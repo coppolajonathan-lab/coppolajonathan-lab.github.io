@@ -112,7 +112,11 @@
       "status": "Session 1 - Jan 8 2027",
       "blurb": "A brand-new crawl for the group. The dungeon is a game show, the floor is collapsing, and the System AI has opinions.",
       "cover": null,
-      "photos": []
+      "photos": [
+         {
+          "src": "images/campaigns/dungeon-crawler-carl/Cover.png"
+        }
+      ]
     }
   ]
 }

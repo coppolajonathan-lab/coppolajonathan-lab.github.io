@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-17T14:30:00-05:00",
+  "updated": "2026-12-15T11:42:46-05:00",
   "teams": [
     {
       "id": "usf",
@@ -7,25 +7,21 @@
       "sport": "College football",
       "league": "FBS · American Conference",
       "color": "#006747",
-      "record": "6–4 (2–4 American)",
-      "last_game": { "date": "2026-11-12", "opponent": "Memphis", "home": true, "score_for": 41, "score_against": 52, "result": "L", "competition": "American Conference" },
+      "record": "7–5 (3–5 American)",
+      "last_game": { "date": "2026-11-28", "opponent": "Tulane", "home": true, "score_for": 34, "score_against": 24, "result": "W", "competition": "American Conference" },
       "recent": [
+        { "date": "2026-11-21", "opponent": "@ Florida Atlantic", "result": "L", "score": "14–35" },
+        { "date": "2026-11-12", "opponent": "Memphis", "result": "L", "score": "41–52" },
         { "date": "2026-11-06", "opponent": "@ East Carolina", "result": "L", "score": "17–20" },
-        { "date": "2026-10-31", "opponent": "UAB", "result": "W", "score": "30–10" },
-        { "date": "2026-10-17", "opponent": "Kent State", "result": "W", "score": "29–2" },
-        { "date": "2026-10-08", "opponent": "@ UTSA", "result": "L", "score": "24–31" }
+        { "date": "2026-10-31", "opponent": "UAB", "result": "W", "score": "30–10" }
       ],
-      "next_game": { "date": "2026-11-21", "opponent": "@ Florida Atlantic", "time": "2:30 PM ET" },
-      "standings": {
-        "title": "Position",
-        "summary": "2–4 in conference play; top two in the American standings make the title game.",
-        "table": null
-      },
+      "next_game": { "date": null, "opponent": "Season over: no bowl invitation", "time": "" },
+      "standings": { "title": "Position", "summary": "Finished 3–5 in American Conference play; out of the title-game race.", "table": null },
       "playoffs": {
         "label": "College Football Playoff",
         "probability": 0,
-        "secondary": { "label": "Bowl eligible", "value": "Yes — 6 wins clinched" },
-        "explanation": "Four losses and a 2–4 conference record take USF out of the American title race and the CFP picture. They're already bowl-eligible."
+        "secondary": { "label": "Bowl game", "value": "None — bowl-eligible at 7–5 but not selected" },
+        "explanation": "Season over. USF finished 7–5 and was bowl-eligible, but the American ranked them 10th in bowl priority, below its eight contracted slots, so they weren't picked (Bay News 9, Dec 10)."
       }
     },
     {
@@ -34,46 +30,42 @@
       "sport": "Rugby union",
       "league": "United Rugby Championship 2026–27",
       "color": "#c8102e",
-      "record": "W1 D1 L3 · 10 pts",
-      "last_game": { "date": "2026-10-24", "opponent": "Leinster", "home": false, "score_for": 18, "score_against": 24, "result": "L", "competition": "URC (Aviva Stadium)" },
+      "record": "W2 D1 L3 · 15 pts",
+      "last_game": { "date": "2026-12-12", "opponent": "Bristol Bears", "home": false, "score_for": 15, "score_against": 14, "result": "W", "competition": "Champions Cup (Ashton Gate)" },
       "recent": [
-        { "date": "2026-10-17", "opponent": "Racing 92", "result": "W", "score": "33–25", "competition": "Champions Cup" },
-        { "date": "2026-10-10", "opponent": "@ Ulster", "result": "D", "score": "26–26" },
-        { "date": "2026-10-03", "opponent": "Bulls", "result": "W", "score": "26–22" },
-        { "date": "2026-09-26", "opponent": "Glasgow Warriors", "result": "L", "score": "20–26" }
+        { "date": "2026-12-05", "opponent": "@ Zebre", "result": "W", "score": "26–5" },
+        { "date": "2026-10-31", "opponent": "Sharks", "result": "L", "score": "3–15" },
+        { "date": "2026-10-24", "opponent": "@ Leinster", "result": "L", "score": "18–24" },
+        { "date": "2026-10-17", "opponent": "Racing 92", "result": "W", "score": "33–25", "competition": "Champions Cup" }
       ],
-      "next_game": { "date": null, "opponent": "URC resumes after the autumn international window", "time": "" },
+      "next_game": { "date": "2026-12-18", "opponent": "Scarlets", "time": "2:45 PM ET" },
       "standings": {
         "title": "URC table (top 8 reach the quarter-finals)",
-        "summary": "11th of 16, 4 points off 8th place.",
+        "summary": "9th of 16, level on 15 points with 8th-placed Dragons (behind on points difference).",
         "cut_line": 8,
         "columns": ["Pos", "Team", "P", "W", "D", "L", "PD", "Pts"],
         "table": [
-          [1, "Glasgow Warriors", 5, 4, 1, 0, 36, 23],
-          [2, "Stormers", 5, 4, 0, 1, 65, 21],
-          [3, "Bulls", 5, 4, 0, 1, 108, 21],
-          [4, "Edinburgh", 5, 4, 0, 1, 28, 19],
-          [5, "Sharks", 5, 4, 0, 1, 33, 19],
-          [6, "Leinster", 5, 3, 0, 2, 68, 18],
-          [7, "Cardiff", 5, 3, 0, 2, 6, 14],
-          [8, "Dragons", 5, 2, 1, 2, 9, 14],
-          [9, "Ospreys", 5, 2, 0, 3, -35, 11],
-          [10, "Benetton", 5, 1, 1, 3, 11, 11],
-          [11, "Munster", 5, 1, 1, 3, -20, 10],
-          [12, "Connacht", 5, 2, 0, 3, -52, 10],
-          [13, "Scarlets", 5, 1, 0, 4, -57, 9],
-          [14, "Lions", 5, 2, 0, 3, -55, 9],
-          [15, "Ulster", 5, 0, 2, 3, -39, 9],
-          [16, "Zebre", 5, 0, 0, 5, -106, 2]
+          [1, "Glasgow Warriors", 6, 4, 2, 0, 36, 25],
+          [2, "Sharks", 6, 5, 0, 1, 47, 24],
+          [3, "Edinburgh", 6, 5, 0, 1, 33, 24],
+          [4, "Leinster", 6, 4, 0, 2, 106, 23],
+          [5, "Bulls", 6, 4, 0, 2, 99, 22],
+          [6, "Stormers", 6, 4, 0, 2, 51, 22],
+          [7, "Connacht", 6, 3, 0, 3, -42, 15],
+          [8, "Dragons", 6, 2, 1, 3, 4, 15],
+          [9, "Munster", 6, 2, 1, 3, 1, 15],
+          [10, "Cardiff", 6, 3, 0, 3, -4, 14],
+          [11, "Lions", 6, 3, 0, 3, -46, 14],
+          [12, "Ulster", 6, 1, 2, 3, -29, 14],
+          [13, "Benetton", 6, 1, 2, 3, 11, 13],
+          [14, "Ospreys", 6, 2, 0, 4, -73, 11],
+          [15, "Scarlets", 6, 1, 0, 5, -67, 10],
+          [16, "Zebre", 6, 0, 0, 6, -127, 2]
         ],
         "highlight": "Munster",
         "order_note": "Order by points; ties broken by wins then points difference as best available from ESPN's table."
       },
-      "playoffs": {
-        "label": "URC quarter-finals (top 8)",
-        "probability": 35,
-        "explanation": "Claude's estimate. Thirteen rounds remain and they're 4 points off 8th, but they've won only once in five league games so far."
-      }
+      "playoffs": { "label": "URC quarter-finals (top 8)", "probability": 45, "explanation": "Claude's estimate. A bonus-point win at Zebre moved them level on points with 8th place, and twelve rounds remain, but they've won only twice in six league games." }
     },
     {
       "id": "leicester",
@@ -81,39 +73,35 @@
       "sport": "Rugby union",
       "league": "Gallagher PREM 2026–27",
       "color": "#00553f",
-      "record": "W4 L1 · 21 pts",
-      "last_game": { "date": "2026-10-30", "opponent": "Bristol Bears", "home": false, "score_for": 22, "score_against": 16, "result": "W", "competition": "PREM (Ashton Gate)" },
+      "record": "W5 L1 · 26 pts",
+      "last_game": { "date": "2026-12-12", "opponent": "Clermont Auvergne", "home": true, "score_for": 28, "score_against": 14, "result": "W", "competition": "Champions Cup (Welford Road)" },
       "recent": [
+        { "date": "2026-12-05", "opponent": "@ Harlequins", "result": "W", "score": "32–28" },
+        { "date": "2026-10-30", "opponent": "@ Bristol Bears", "result": "W", "score": "22–16" },
         { "date": "2026-10-24", "opponent": "Northampton Saints", "result": "W", "score": "28–7" },
-        { "date": "2026-10-18", "opponent": "@ Pau", "result": "L", "score": "17–41", "competition": "Champions Cup" },
-        { "date": "2026-10-09", "opponent": "Gloucester", "result": "W", "score": "38–31" },
-        { "date": "2026-10-03", "opponent": "@ Newcastle", "result": "W", "score": "24–19" }
+        { "date": "2026-10-18", "opponent": "@ Pau", "result": "L", "score": "17–41", "competition": "Champions Cup" }
       ],
-      "next_game": { "date": null, "opponent": "PREM resumes after the autumn international window", "time": "" },
+      "next_game": { "date": "2026-12-19", "opponent": "Sale Sharks", "time": "10:05 AM ET" },
       "standings": {
         "title": "PREM table (top 4 reach the semi-finals)",
         "summary": "1st, 5 points clear.",
         "cut_line": 4,
         "columns": ["Pos", "Team", "P", "W", "D", "L", "PD", "Pts"],
         "table": [
-          [1, "Leicester Tigers", 5, 4, 0, 1, 37, 21],
-          [2, "Gloucester", 5, 3, 0, 2, 66, 16],
-          [3, "Northampton Saints", 5, 3, 0, 2, 34, 16],
-          [4, "Saracens", 5, 3, 0, 2, 11, 16],
-          [5, "Bath", 5, 3, 0, 2, -11, 16],
-          [6, "Bristol Bears", 5, 3, 0, 2, 9, 15],
-          [7, "Harlequins", 5, 2, 0, 3, -47, 12],
-          [8, "Sale Sharks", 5, 2, 0, 3, -24, 10],
-          [9, "Exeter Chiefs", 5, 1, 0, 4, -37, 10],
-          [10, "Newcastle", 5, 1, 0, 4, -38, 9]
+          [1, "Leicester Tigers", 6, 5, 0, 1, 41, 26],
+          [2, "Gloucester", 6, 4, 0, 2, 98, 21],
+          [3, "Saracens", 6, 4, 0, 2, 14, 21],
+          [4, "Bristol Bears", 6, 4, 0, 2, 21, 20],
+          [5, "Northampton Saints", 6, 3, 0, 3, 31, 18],
+          [6, "Bath", 6, 3, 0, 3, -23, 17],
+          [7, "Harlequins", 6, 2, 0, 4, -51, 14],
+          [8, "Sale Sharks", 6, 2, 1, 3, -24, 13],
+          [9, "Exeter Chiefs", 6, 1, 1, 4, -37, 13],
+          [10, "Newcastle", 6, 1, 0, 5, -70, 9]
         ],
         "highlight": "Leicester Tigers"
       },
-      "playoffs": {
-        "label": "PREM semi-finals (top 4)",
-        "probability": 70,
-        "explanation": "Claude's estimate. They're top of the table after five rounds with a 5-point cushion, but there's a long way to go."
-      }
+      "playoffs": { "label": "PREM semi-finals (top 4)", "probability": 75, "explanation": "Claude's estimate. Five straight PREM wins have them top by 5 points after six rounds, and they're 6 clear of 5th, but twelve rounds remain." }
     },
     {
       "id": "bucs",
@@ -121,32 +109,28 @@
       "sport": "NFL",
       "league": "NFC South",
       "color": "#d50a0a",
-      "record": "3–6",
-      "last_game": { "date": "2026-11-08", "opponent": "Chicago Bears", "home": false, "score_for": 24, "score_against": 27, "result": "L", "competition": "Sunday Night Football" },
+      "record": "5–8",
+      "last_game": { "date": "2026-12-13", "opponent": "Baltimore Ravens", "home": false, "score_for": 33, "score_against": 32, "result": "W", "competition": "Week 14" },
       "recent": [
-        { "date": "2026-11-01", "opponent": "Atlanta Falcons", "result": "W", "score": "16–0" },
-        { "date": "2026-10-25", "opponent": "@ Carolina Panthers", "result": "W", "score": "43–13" },
-        { "date": "2026-10-18", "opponent": "Pittsburgh Steelers", "result": "L", "score": "19–26" },
-        { "date": "2026-10-08", "opponent": "@ Dallas Cowboys", "result": "W", "score": "24–16" }
+        { "date": "2026-12-06", "opponent": "Los Angeles Chargers", "result": "W", "score": "20–12" },
+        { "date": "2026-11-30", "opponent": "Carolina Panthers", "result": "L", "score": "20–38" },
+        { "date": "2026-11-22", "opponent": "@ Detroit Lions", "result": "L", "score": "21–31" },
+        { "date": "2026-11-08", "opponent": "@ Chicago Bears", "result": "L", "score": "24–27" }
       ],
-      "next_game": { "date": "2026-11-22", "opponent": "@ Detroit Lions", "time": "1:00 PM ET" },
+      "next_game": { "date": "2026-12-20", "opponent": "New Orleans Saints", "time": "1:00 PM ET" },
       "standings": {
         "title": "NFC South",
-        "summary": "2nd in the division, 12th in the NFC. One game behind Carolina.",
+        "summary": "2nd in the division, 11th in the NFC. Two games behind Carolina with four to play.",
         "columns": ["Team", "W", "L", "Pct", "NFC rank"],
         "table": [
-          ["Carolina Panthers", 4, 5, ".444", 4],
-          ["Tampa Bay Buccaneers", 3, 6, ".333", 12],
-          ["New Orleans Saints", 3, 6, ".333", 13],
-          ["Atlanta Falcons", 3, 7, ".300", 14]
+          ["Carolina Panthers", 7, 6, ".538", 4],
+          ["Tampa Bay Buccaneers", 5, 8, ".385", 11],
+          ["Atlanta Falcons", 3, 10, ".231", 15],
+          ["New Orleans Saints", 3, 10, ".231", 16]
         ],
         "highlight": "Tampa Bay Buccaneers"
       },
-      "playoffs": {
-        "label": "Make playoffs",
-        "probability": 20,
-        "explanation": "Claude's estimate. The wild card is a long shot, but the NFC South leader is only 4–5, so winning the division is still realistic."
-      }
+      "playoffs": { "label": "Make playoffs", "probability": 10, "explanation": "playoffpicture.org simulation model (20,000 sims), Dec 15: 10% to make the playoffs, 9% to win the NFC South. Back-to-back wins keep them alive, but they're two games behind Carolina with four left." }
     },
     {
       "id": "pats",
@@ -154,39 +138,41 @@
       "sport": "NFL",
       "league": "AFC East",
       "color": "#2f5d9a",
-      "record": "5–5",
-      "last_game": { "date": "2026-11-15", "opponent": "Detroit Lions", "home": false, "score_for": 10, "score_against": 35, "result": "L", "competition": "Munich, Germany" },
+      "record": "7–6",
+      "last_game": { "date": "2026-12-10", "opponent": "Minnesota Vikings", "home": true, "score_for": 9, "score_against": 10, "result": "L", "competition": "Thursday Night Football" },
       "recent": [
-        { "date": "2026-11-08", "opponent": "Green Bay Packers", "result": "L", "score": "27–45" },
-        { "date": "2026-11-01", "opponent": "@ Miami Dolphins", "result": "W", "score": "24–19" },
-        { "date": "2026-10-22", "opponent": "@ Chicago Bears", "result": "L", "score": "24–30" },
-        { "date": "2026-10-18", "opponent": "New York Jets", "result": "W", "score": "26–19" }
+        { "date": "2026-12-06", "opponent": "Buffalo Bills", "result": "W", "score": "26–24" },
+        { "date": "2026-11-29", "opponent": "@ Los Angeles Chargers", "result": "W", "score": "35–10" },
+        { "date": "2026-11-15", "opponent": "@ Detroit Lions", "result": "L", "score": "10–35" },
+        { "date": "2026-11-08", "opponent": "Green Bay Packers", "result": "L", "score": "27–45" }
       ],
-      "next_game": { "date": "2026-11-29", "opponent": "@ Los Angeles Chargers", "time": "4:05 PM ET" },
+      "next_game": { "date": "2026-12-21", "opponent": "@ Kansas City Chiefs", "time": "8:15 PM ET" },
       "standings": {
         "title": "AFC East",
-        "summary": "2nd in the division, 8th in the AFC: first team out of the 7 playoff spots.",
+        "summary": "2nd in the division, 8th in the AFC: first team out, one game behind the 8–5 Browns and Steelers.",
         "columns": ["Team", "W", "L", "Pct", "AFC rank"],
         "table": [
-          ["Buffalo Bills", 8, 1, ".889", 1],
-          ["New England Patriots", 5, 5, ".500", 8],
-          ["New York Jets", 2, 8, ".200", 13],
-          ["Miami Dolphins", 1, 8, ".111", 15]
+          ["Buffalo Bills", 11, 2, ".846", 1],
+          ["New England Patriots", 7, 6, ".538", 8],
+          ["New York Jets", 4, 9, ".308", 11],
+          ["Miami Dolphins", 1, 12, ".077", 16]
         ],
         "highlight": "New England Patriots"
       },
-      "playoffs": {
-        "label": "Make playoffs",
-        "probability": 30,
-        "explanation": "Claude's estimate. They're on the bubble at 8th, coming off two straight losses. Games against the Chargers, Jets and Dolphins are winnable; Buffalo, Kansas City, Minnesota and Denver are not easy."
-      }
+      "playoffs": { "label": "Make playoffs", "probability": 55, "explanation": "playoffpicture.org simulation model (20,000 sims), Dec 15: 55% to make the playoffs. They're a game out of the 7th seed, with a tough trip to Kansas City next before the Jets, Broncos and Dolphins." }
     }
   ],
   "sources": [
-    { "title": "Sportradar via Claude sports data (NFL & NCAAFB scores, NFL standings)", "url": "https://www.sportradar.com/" },
+    { "title": "Sportradar via Claude sports data (used in earlier refreshes)", "url": "https://www.sportradar.com/" },
     { "title": "ESPN — URC table 2026–27", "url": "https://africa.espn.com/rugby/table/_/league/270557" },
     { "title": "ESPN — Gallagher PREM table 2026–27", "url": "https://www.espn.com.br/rugby/classificacao/_/liga/267979" },
     { "title": "ESPN — Munster results", "url": "https://africa.espn.com/rugby/results/_/team/25925" },
-    { "title": "ESPN — Leicester Tigers results", "url": "https://africa.espn.com/rugby/results/_/team/25903" }
+    { "title": "ESPN — Leicester Tigers results", "url": "https://africa.espn.com/rugby/results/_/team/25903" },
+    { "title": "NFL.com — 2026 conference standings", "url": "https://www.nfl.com/standings/conference/2026/reg" },
+    { "title": "playoffpicture.org — NFL playoff odds (Dec 15)", "url": "https://playoffpicture.org/nfl/playoff-picture/" },
+    { "title": "Pro Football Reference — Patriots 2026 game log", "url": "https://www.pro-football-reference.com/teams/nwe/2026/gamelog" },
+    { "title": "Bay News 9 — USF bowl snub despite 7–5 record", "url": "https://baynews9.com/fl/tampa/sports/2026/12/10/usf-speaks-on-bowl-game-snub-despite-7-5-record" },
+    { "title": "ESPN (UK) — Gallagher PREM table 2026–27", "url": "https://www.espn.co.uk/rugby/table/_/league/267979" },
+    { "title": "RugbyPass — Munster fixtures & results", "url": "https://www.rugbypass.com/teams/munster/fixtures-results" }
   ]
 }

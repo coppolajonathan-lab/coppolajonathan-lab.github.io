@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:22:00-05:00",
+  "updated": "2026-12-17T00:34:00-05:00",
   "region": "Community theaters within roughly one hour's drive of Tampa, FL",
   "baritenor_definition": "A baritenor role sits between baritone and tenor: a working range of roughly G2/A2 up to A4–B♭4, with the tessitura living around C3–F4 and the big notes around G4–A4. 'Strong' means the role is a textbook baritenor sing. 'Possible' means it's written for a high baritone or low tenor and a baritenor could likely cover it.",
   "auditions": [
@@ -57,7 +57,7 @@
         "2027-02-07",
         "2027-02-08"
       ],
-      "audition_text": "Sun Feb 7 & Mon Feb 8, 7:00 PM (marked \"New Dates\" on the theater's page; an earlier listing said Feb 21–22)",
+      "audition_text": "Sun Feb 7 & Mon Feb 8, 7:00 PM (marked \"New Dates\" on the theater's page; the BroadwayWorld non-Equity listing still shows Sun Feb 21 & Mon Feb 22, 2027, 7:00 PM)",
       "show_dates_text": "TBA (2026–27 season)",
       "show_start": null,
       "show_end": null,
@@ -235,7 +235,7 @@
       "show_dates_text": "Feb 19 – 28, 2027",
       "roles": "J.M. Barrie (baritenor lead)",
       "url": "https://www.lakelandcommunitytheatre.com/",
-      "note": "Still no audition notice found on Dec 16 — opens Feb 19, 2027, so a call should be imminent."
+      "note": "Still no audition notice found on Dec 17 — opens Feb 19, 2027, so a call should be imminent."
     },
     {
       "musical": "A Gentleman's Guide to Love and Murder",
@@ -290,6 +290,15 @@
       "roles": "Jeff Moss (baritone/baritenor lead)",
       "url": "https://franciswilsonplayhouse.org/season-97/",
       "note": "No audition notice found; may already be cast given the February opening."
+    },
+    {
+      "musical": "The Prom",
+      "theater_group": "The Sarasota Players",
+      "city": "Sarasota",
+      "show_dates_text": "Aug 25 – Sep 5, 2027 (Payne Park Auditorium)",
+      "roles": "Trent Oliver (baritone/baritenor), Barry Glickman (tenor, sits high)",
+      "url": "https://theplayers.org/elementor-13426/",
+      "note": "Listed in the Players' 97th season; no audition notice yet."
     }
   ],
   "groups_checked": [
@@ -359,5 +368,5 @@
       "url": "https://www.newtampaplayers.org/"
     }
   ],
-  "notes": "No new musical calls this sweep. Theatre Winter Haven's Come From Away/Dear Evan Hansen auditions wrapped Dec 15; Richey Suncoast added The Producers (auditions March 2027, dates TBA) to the watchlist. Eight O'Clock, Stage West and Carrollwood Players pages couldn't be fetched directly or showed no new musicals (Carrollwood Players' upcoming calls are all plays), so those entries are kept as previously recorded."
+  "notes": "No new musical calls this sweep; added The Sarasota Players' The Prom (Aug 2027) to the watchlist. Big Fish dates still conflict (theater page says Feb 7–8, BroadwayWorld says Feb 21–22); Eight O'Clock, Lakeland, Richey Suncoast and Francis Wilson pages couldn't be fetched directly, so those entries are kept as previously recorded."
 }

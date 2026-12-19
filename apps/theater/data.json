@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:17:00-05:00",
+  "updated": "2026-12-19T00:25:00-05:00",
   "region": "Community theaters within roughly one hour's drive of Tampa, FL",
   "baritenor_definition": "A baritenor role sits between baritone and tenor: a working range of roughly G2/A2 up to A4–B♭4, with the tessitura living around C3–F4 and the big notes around G4–A4. 'Strong' means the role is a textbook baritenor sing. 'Possible' means it's written for a high baritone or low tenor and a baritenor could likely cover it.",
   "auditions": [
@@ -225,6 +225,56 @@
           "notes": "Mathlete MC; featured rap/pop number."
         }
       ]
+    },
+    {
+      "musical": "A Gentleman's Guide to Love and Murder",
+      "theater_group": "Lakeland Community Theatre",
+      "city": "Lakeland",
+      "audition_dates": [
+        "2027-02-15",
+        "2027-02-16"
+      ],
+      "audition_text": "Mon Feb 15 & Tue Feb 16, 2027, 6:30 PM at 121 S Lake Ave, Lakeland. Ages 16–65+; bring sheet music and be ready to sing 16 bars. Callbacks TBA. All roles open.",
+      "show_dates_text": "Opens Apr 9, 2027",
+      "show_start": "2027-04-09",
+      "show_end": null,
+      "url": "https://lakelandcommunitytheatre.com/?p=3241",
+      "roles": [
+        {
+          "role": "Monty Navarro",
+          "fit": "strong",
+          "listed_range": "No breakdown posted; from the show's standard casting",
+          "notes": "Leading man; tenor/high-baritone sing that's routinely cast with baritenors."
+        },
+        {
+          "role": "The D'Ysquith Family",
+          "fit": "possible",
+          "listed_range": "No breakdown posted; from the show's standard casting",
+          "notes": "Comic tour-de-force playing eight heirs; character baritone line, more acting than singing."
+        }
+      ]
+    },
+    {
+      "musical": "Disney's The Little Mermaid",
+      "theater_group": "Lakeland Community Theatre",
+      "city": "Lakeland",
+      "audition_dates": [
+        "2027-04-26",
+        "2027-04-27"
+      ],
+      "audition_text": "Mon Apr 26 & Tue Apr 27, 2027, 6:30 PM at 121 S Lake Ave, Lakeland. Ages 16–65+; bring sheet music and be ready to sing 16 bars. Callbacks TBA. All roles open.",
+      "show_dates_text": "TBA",
+      "show_start": null,
+      "show_end": null,
+      "url": "https://lakelandcommunitytheatre.com/?p=3241",
+      "roles": [
+        {
+          "role": "Prince Eric",
+          "fit": "possible",
+          "listed_range": "No breakdown posted; from the show's standard casting",
+          "notes": "Romantic lead; high baritone/tenor (\"Her Voice\", \"One Step Closer\")."
+        }
+      ]
     }
   ],
   "watchlist": [
@@ -235,16 +285,7 @@
       "show_dates_text": "Feb 19 – 28, 2027",
       "roles": "J.M. Barrie (baritenor lead)",
       "url": "https://www.lakelandcommunitytheatre.com/",
-      "note": "Still no audition notice found on Dec 18 — opens Feb 19, 2027, so a call should be imminent (or it may be cast privately)."
-    },
-    {
-      "musical": "A Gentleman's Guide to Love and Murder",
-      "theater_group": "Lakeland Community Theatre",
-      "city": "Lakeland",
-      "show_dates_text": "Opens Apr 9, 2027",
-      "roles": "Monty Navarro (tenor/baritenor), D'Ysquith family (baritone character)",
-      "url": "https://www.lakelandcommunitytheatre.com/",
-      "note": "LCT's site now lists the opening as Apr 9, 2027 (previously recorded as Jul 16–25). Main Stage audition notice not posted yet."
+      "note": "Still no audition notice found on Dec 19 (LCT's events list shows calls only for Gentleman's Guide, The Little Mermaid and plays) — opens Feb 19, 2027, so it may be cast privately."
     },
     {
       "musical": "The Producers",
@@ -368,5 +409,5 @@
       "url": "https://www.newtampaplayers.org/"
     }
   ],
-  "notes": "No new musical calls this sweep. Big Fish dates still conflict (theater page last showed Feb 7–8; BroadwayWorld still lists Feb 21–22, 2027). Eight O'Clock, Stage West, MAD and Carrollwood Cultural Center pages couldn't be fetched directly, so those entries are kept as previously recorded; Carrollwood Players' upcoming calls are all plays."
+  "notes": "New: Lakeland Community Theatre posted Main Stage calls for A Gentleman's Guide to Love and Murder (Feb 15–16, 2027) and The Little Mermaid (Apr 26–27, 2027). Big Fish dates still conflict (theater page last showed Feb 7–8; BroadwayWorld still lists Feb 21–22, 2027); Eight O'Clock, Stage West, MAD, Richey Suncoast and Carrollwood Players pages couldn't be fetched directly, so those entries are kept as previously recorded."
 }

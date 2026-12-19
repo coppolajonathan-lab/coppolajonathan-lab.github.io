@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:20:35-05:00",
+  "updated": "2026-12-19T00:21:35-05:00",
   "teams": [
     {
       "id": "usf",
@@ -30,18 +30,18 @@
       "sport": "Rugby union",
       "league": "United Rugby Championship 2026–27",
       "color": "#c8102e",
-      "record": "W2 D1 L3 · 15 pts",
-      "last_game": { "date": "2026-12-12", "opponent": "Bristol Bears", "home": false, "score_for": 15, "score_against": 14, "result": "W", "competition": "Champions Cup (Ashton Gate)" },
+      "record": "W3 D1 L3 · 19 pts",
+      "last_game": { "date": "2026-12-18", "opponent": "Scarlets", "home": true, "score_for": 10, "score_against": 0, "result": "W", "competition": "URC (Virgin Media Park, Cork)" },
       "recent": [
+        { "date": "2026-12-12", "opponent": "@ Bristol Bears", "result": "W", "score": "15–14", "competition": "Champions Cup" },
         { "date": "2026-12-05", "opponent": "@ Zebre", "result": "W", "score": "26–5" },
         { "date": "2026-10-31", "opponent": "Sharks", "result": "L", "score": "3–15" },
-        { "date": "2026-10-24", "opponent": "@ Leinster", "result": "L", "score": "18–24" },
-        { "date": "2026-10-17", "opponent": "Racing 92", "result": "W", "score": "33–25", "competition": "Champions Cup" }
+        { "date": "2026-10-24", "opponent": "@ Leinster", "result": "L", "score": "18–24" }
       ],
-      "next_game": { "date": "2026-12-18", "opponent": "Scarlets", "time": "2:45 PM ET" },
+      "next_game": { "date": "2026-12-27", "opponent": "Leinster", "time": "2:45 PM ET" },
       "standings": {
         "title": "URC table (top 8 reach the quarter-finals)",
-        "summary": "9th of 16, level on 15 points with 8th-placed Dragons (behind on points difference).",
+        "summary": "7th of 16 after Friday's 10–0 win over Scarlets, 4 points above the cut line. The rest of round 7 is still to come, so most teams have a game in hand.",
         "cut_line": 8,
         "columns": ["Pos", "Team", "P", "W", "D", "L", "PD", "Pts"],
         "table": [
@@ -51,21 +51,21 @@
           [4, "Leinster", 6, 4, 0, 2, 106, 23],
           [5, "Bulls", 6, 4, 0, 2, 99, 22],
           [6, "Stormers", 6, 4, 0, 2, 51, 22],
-          [7, "Connacht", 6, 3, 0, 3, -42, 15],
-          [8, "Dragons", 6, 2, 1, 3, 4, 15],
-          [9, "Munster", 6, 2, 1, 3, 1, 15],
+          [7, "Munster", 7, 3, 1, 3, 11, 19],
+          [8, "Connacht", 6, 3, 0, 3, -42, 15],
+          [9, "Dragons", 6, 2, 1, 3, 4, 15],
           [10, "Cardiff", 6, 3, 0, 3, -4, 14],
           [11, "Lions", 6, 3, 0, 3, -46, 14],
           [12, "Ulster", 6, 1, 2, 3, -29, 14],
           [13, "Benetton", 6, 1, 2, 3, 11, 13],
           [14, "Ospreys", 6, 2, 0, 4, -73, 11],
-          [15, "Scarlets", 6, 1, 0, 5, -67, 10],
+          [15, "Scarlets", 7, 1, 0, 6, -77, 10],
           [16, "Zebre", 6, 0, 0, 6, -127, 2]
         ],
         "highlight": "Munster",
-        "order_note": "Order by points; ties broken by wins then points difference as best available from ESPN's table."
+        "order_note": "Order by points; ties broken by wins then points difference. ESPN's table hadn't updated for round 7's Friday game, so the Munster and Scarlets rows add the 10–0 result (no bonus points) to ESPN's figures."
       },
-      "playoffs": { "label": "URC quarter-finals (top 8)", "probability": 45, "explanation": "Claude's estimate. A bonus-point win at Zebre moved them level on points with 8th place, and twelve rounds remain, but they've won only twice in six league games." }
+      "playoffs": { "label": "URC quarter-finals (top 8)", "probability": 55, "explanation": "Claude's estimate. Back-to-back URC wins (10–0 over Scarlets, no bonus point) lift them to 7th, 4 points above the cut, but most rivals have a game in hand and Leinster visit next." }
     },
     {
       "id": "leicester",
@@ -173,6 +173,8 @@
     { "title": "Pro Football Reference — Patriots 2026 game log", "url": "https://www.pro-football-reference.com/teams/nwe/2026/gamelog" },
     { "title": "Bay News 9 — USF bowl snub despite 7–5 record", "url": "https://baynews9.com/fl/tampa/sports/2026/12/10/usf-speaks-on-bowl-game-snub-despite-7-5-record" },
     { "title": "ESPN (UK) — Gallagher PREM table 2026–27", "url": "https://www.espn.co.uk/rugby/table/_/league/267979" },
-    { "title": "RugbyPass — Munster fixtures & results", "url": "https://www.rugbypass.com/teams/munster/fixtures-results" }
+    { "title": "RugbyPass — Munster fixtures & results", "url": "https://www.rugbypass.com/teams/munster/fixtures-results" },
+    { "title": "Swansea Bay News — Scarlets lose 10–0 to Munster in Cork (Dec 18)", "url": "https://swanseabaynews.com/scarlets-two-sin-bins-cost-west-walians-in-10-0-defeat-in-cork/" },
+    { "title": "Dave.sport — Gleeson try secures 10–0 Munster win over Scarlets", "url": "https://dave.sport/news/munster-scarlets-brian-gleeson-10-0/" }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:21:35-05:00",
+  "updated": "2026-12-20T00:22:59-05:00",
   "teams": [
     {
       "id": "usf",
@@ -41,31 +41,31 @@
       "next_game": { "date": "2026-12-27", "opponent": "Leinster", "time": "2:45 PM ET" },
       "standings": {
         "title": "URC table (top 8 reach the quarter-finals)",
-        "summary": "7th of 16 after Friday's 10–0 win over Scarlets, 4 points above the cut line. The rest of round 7 is still to come, so most teams have a game in hand.",
+        "summary": "9th of 16 after round 7, level on 19 points with 8th-placed Cardiff but behind them on wins. Round 7 is complete, so every team has played seven.",
         "cut_line": 8,
         "columns": ["Pos", "Team", "P", "W", "D", "L", "PD", "Pts"],
         "table": [
-          [1, "Glasgow Warriors", 6, 4, 2, 0, 36, 25],
-          [2, "Sharks", 6, 5, 0, 1, 47, 24],
-          [3, "Edinburgh", 6, 5, 0, 1, 33, 24],
-          [4, "Leinster", 6, 4, 0, 2, 106, 23],
-          [5, "Bulls", 6, 4, 0, 2, 99, 22],
-          [6, "Stormers", 6, 4, 0, 2, 51, 22],
-          [7, "Munster", 7, 3, 1, 3, 11, 19],
-          [8, "Connacht", 6, 3, 0, 3, -42, 15],
-          [9, "Dragons", 6, 2, 1, 3, 4, 15],
-          [10, "Cardiff", 6, 3, 0, 3, -4, 14],
-          [11, "Lions", 6, 3, 0, 3, -46, 14],
-          [12, "Ulster", 6, 1, 2, 3, -29, 14],
-          [13, "Benetton", 6, 1, 2, 3, 11, 13],
-          [14, "Ospreys", 6, 2, 0, 4, -73, 11],
+          [1, "Leinster", 7, 5, 0, 2, 131, 28],
+          [2, "Stormers", 7, 5, 0, 2, 93, 27],
+          [3, "Bulls", 7, 5, 0, 2, 108, 26],
+          [4, "Edinburgh", 7, 5, 0, 2, 30, 26],
+          [5, "Glasgow Warriors", 7, 4, 2, 1, 11, 25],
+          [6, "Sharks", 7, 5, 0, 2, 38, 24],
+          [7, "Connacht", 7, 4, 0, 3, -39, 20],
+          [8, "Cardiff", 7, 4, 0, 3, 7, 19],
+          [9, "Munster", 7, 3, 1, 3, 11, 19],
+          [10, "Ulster", 7, 2, 2, 3, 7, 19],
+          [11, "Benetton", 7, 2, 2, 3, 15, 17],
+          [12, "Dragons", 7, 2, 1, 4, -7, 15],
+          [13, "Lions", 7, 3, 0, 4, -88, 14],
+          [14, "Ospreys", 7, 2, 0, 5, -109, 11],
           [15, "Scarlets", 7, 1, 0, 6, -77, 10],
-          [16, "Zebre", 6, 0, 0, 6, -127, 2]
+          [16, "Zebre", 7, 0, 0, 7, -131, 3]
         ],
         "highlight": "Munster",
-        "order_note": "Order by points; ties broken by wins then points difference. ESPN's table hadn't updated for round 7's Friday game, so the Munster and Scarlets rows add the 10–0 result (no bonus points) to ESPN's figures."
+        "order_note": "Order by points; ties broken by wins then points difference. Table from RugbyPass after round 7 (all teams on 7 played)."
       },
-      "playoffs": { "label": "URC quarter-finals (top 8)", "probability": 55, "explanation": "Claude's estimate. Back-to-back URC wins (10–0 over Scarlets, no bonus point) lift them to 7th, 4 points above the cut, but most rivals have a game in hand and Leinster visit next." }
+      "playoffs": { "label": "URC quarter-finals (top 8)", "probability": 45, "explanation": "Claude's estimate. Munster's 10–0 win was followed by bonus-point wins for Connacht and Cardiff, which pushed them to 9th, just outside the cut on wins. Leinster, top of the table, visit next, with 11 rounds left." }
     },
     {
       "id": "leicester",
@@ -73,35 +73,35 @@
       "sport": "Rugby union",
       "league": "Gallagher PREM 2026–27",
       "color": "#00553f",
-      "record": "W5 L1 · 26 pts",
-      "last_game": { "date": "2026-12-12", "opponent": "Clermont Auvergne", "home": true, "score_for": 28, "score_against": 14, "result": "W", "competition": "Champions Cup (Welford Road)" },
+      "record": "W5 L2 · 27 pts",
+      "last_game": { "date": "2026-12-19", "opponent": "Sale Sharks", "home": true, "score_for": 24, "score_against": 31, "result": "L", "competition": "PREM (Welford Road)" },
       "recent": [
+        { "date": "2026-12-12", "opponent": "Clermont Auvergne", "result": "W", "score": "28–14", "competition": "Champions Cup" },
         { "date": "2026-12-05", "opponent": "@ Harlequins", "result": "W", "score": "32–28" },
         { "date": "2026-10-30", "opponent": "@ Bristol Bears", "result": "W", "score": "22–16" },
-        { "date": "2026-10-24", "opponent": "Northampton Saints", "result": "W", "score": "28–7" },
-        { "date": "2026-10-18", "opponent": "@ Pau", "result": "L", "score": "17–41", "competition": "Champions Cup" }
+        { "date": "2026-10-24", "opponent": "Northampton Saints", "result": "W", "score": "28–7" }
       ],
-      "next_game": { "date": "2026-12-19", "opponent": "Sale Sharks", "time": "10:05 AM ET" },
+      "next_game": { "date": "2026-12-27", "opponent": "@ Bath", "time": "12:30 PM ET" },
       "standings": {
         "title": "PREM table (top 4 reach the semi-finals)",
-        "summary": "1st, 5 points clear.",
+        "summary": "Still 1st, but only 1 point clear of Saracens after Saturday's home defeat. Bristol and Harlequins play their round 7 game on Sunday.",
         "cut_line": 4,
         "columns": ["Pos", "Team", "P", "W", "D", "L", "PD", "Pts"],
         "table": [
-          [1, "Leicester Tigers", 6, 5, 0, 1, 41, 26],
-          [2, "Gloucester", 6, 4, 0, 2, 98, 21],
-          [3, "Saracens", 6, 4, 0, 2, 14, 21],
-          [4, "Bristol Bears", 6, 4, 0, 2, 21, 20],
-          [5, "Northampton Saints", 6, 3, 0, 3, 31, 18],
-          [6, "Bath", 6, 3, 0, 3, -23, 17],
-          [7, "Harlequins", 6, 2, 0, 4, -51, 14],
-          [8, "Sale Sharks", 6, 2, 1, 3, -24, 13],
-          [9, "Exeter Chiefs", 6, 1, 1, 4, -37, 13],
-          [10, "Newcastle", 6, 1, 0, 5, -70, 9]
+          [1, "Leicester Tigers", 7, 5, 0, 2, 34, 27],
+          [2, "Saracens", 7, 5, 0, 2, 27, 26],
+          [3, "Bath", 7, 4, 0, 3, 37, 22],
+          [4, "Gloucester", 7, 4, 0, 3, 85, 21],
+          [5, "Bristol Bears", 6, 4, 0, 2, 21, 20],
+          [6, "Northampton Saints", 7, 3, 1, 3, 31, 20],
+          [7, "Sale Sharks", 7, 3, 1, 3, -17, 17],
+          [8, "Exeter Chiefs", 7, 1, 2, 4, -37, 15],
+          [9, "Harlequins", 6, 2, 0, 4, -51, 14],
+          [10, "Newcastle", 7, 1, 0, 6, -130, 9]
         ],
         "highlight": "Leicester Tigers"
       },
-      "playoffs": { "label": "PREM semi-finals (top 4)", "probability": 75, "explanation": "Claude's estimate. Five straight PREM wins have them top by 5 points after six rounds, and they're 6 clear of 5th, but twelve rounds remain." }
+      "playoffs": { "label": "PREM semi-finals (top 4)", "probability": 70, "explanation": "Claude's estimate. A first PREM defeat since round 1 (24–31 to Sale, with a losing bonus point) cuts their lead to 1 point, though they're still 5 clear of 5th with eleven rounds left. Next up is a trip to Bath." }
     },
     {
       "id": "bucs",
@@ -152,7 +152,7 @@
         "summary": "2nd in the division, 8th in the AFC: first team out, one game behind the 8–5 Browns and Steelers.",
         "columns": ["Team", "W", "L", "Pct", "AFC rank"],
         "table": [
-          ["Buffalo Bills", 11, 2, ".846", 1],
+          ["Buffalo Bills", 12, 2, ".857", 1],
           ["New England Patriots", 7, 6, ".538", 8],
           ["New York Jets", 4, 9, ".308", 11],
           ["Miami Dolphins", 1, 12, ".077", 16]
@@ -175,6 +175,10 @@
     { "title": "ESPN (UK) — Gallagher PREM table 2026–27", "url": "https://www.espn.co.uk/rugby/table/_/league/267979" },
     { "title": "RugbyPass — Munster fixtures & results", "url": "https://www.rugbypass.com/teams/munster/fixtures-results" },
     { "title": "Swansea Bay News — Scarlets lose 10–0 to Munster in Cork (Dec 18)", "url": "https://swanseabaynews.com/scarlets-two-sin-bins-cost-west-walians-in-10-0-defeat-in-cork/" },
-    { "title": "Dave.sport — Gleeson try secures 10–0 Munster win over Scarlets", "url": "https://dave.sport/news/munster-scarlets-brian-gleeson-10-0/" }
+    { "title": "Dave.sport — Gleeson try secures 10–0 Munster win over Scarlets", "url": "https://dave.sport/news/munster-scarlets-brian-gleeson-10-0/" },
+    { "title": "Dave.sport — Sale stun Leicester 31–24 (Dec 19)", "url": "https://dave.sport/news/leicester-24-31-sale-match-report" },
+    { "title": "RugbyPass — URC table 2026/27", "url": "https://www.rugbypass.com/live/bulls-vs-sharks/table" },
+    { "title": "ESPN Brasil — Gallagher PREM table 2026–27", "url": "https://www.espn.com.br/rugby/classificacao/_/liga/267979/ordenar/gamesbye" },
+    { "title": "theScore — Bills 34, Bears 28 (Dec 19)", "url": "https://www.thescore.com/nfl/event/140787" }
   ]
 }

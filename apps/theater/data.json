@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:25:00-05:00",
+  "updated": "2026-12-20T00:20:00-05:00",
   "region": "Community theaters within roughly one hour's drive of Tampa, FL",
   "baritenor_definition": "A baritenor role sits between baritone and tenor: a working range of roughly G2/A2 up to A4–B♭4, with the tessitura living around C3–F4 and the big notes around G4–A4. 'Strong' means the role is a textbook baritenor sing. 'Possible' means it's written for a high baritone or low tenor and a baritenor could likely cover it.",
   "auditions": [
@@ -285,7 +285,7 @@
       "show_dates_text": "Feb 19 – 28, 2027",
       "roles": "J.M. Barrie (baritenor lead)",
       "url": "https://www.lakelandcommunitytheatre.com/",
-      "note": "Still no audition notice found on Dec 19 (LCT's events list shows calls only for Gentleman's Guide, The Little Mermaid and plays) — opens Feb 19, 2027, so it may be cast privately."
+      "note": "Still no audition notice found on Dec 20 (LCT's events list shows calls only for Gentleman's Guide, The Little Mermaid and plays) — opens Feb 19, 2027, so it may be cast privately."
     },
     {
       "musical": "The Producers",
@@ -340,6 +340,24 @@
       "roles": "Trent Oliver (baritone/baritenor), Barry Glickman (tenor, sits high)",
       "url": "https://theplayers.org/elementor-13426/",
       "note": "Listed in the Players' 97th season; no audition notice yet."
+    },
+    {
+      "musical": "Sister Act",
+      "theater_group": "Carrollwood Players Theatre",
+      "city": "Tampa",
+      "show_dates_text": "May 14 – Jun 5, 2027 (Mainstage)",
+      "roles": "Eddie Souther (baritenor), Curtis Jackson (baritone)",
+      "url": "https://carrollwoodplayers.org/auditions-2/",
+      "note": "In CPT's 2026–27 season brochure; not yet on the auditions page, which lists calls only through Feb 1 (calls go live 30–45 days ahead)."
+    },
+    {
+      "musical": "Freaky Friday",
+      "theater_group": "Carrollwood Players Theatre",
+      "city": "Tampa",
+      "show_dates_text": "Feb 26 – Mar 14, 2027 (Mainstage)",
+      "roles": "Mike (tenor/baritenor love interest), Mr. Blumen (baritone)",
+      "url": "https://carrollwoodplayers.org/auditions-2/",
+      "note": "In CPT's 2026–27 season brochure; no audition call found on the auditions page, so it may already be cast given the late-February opening."
     }
   ],
   "groups_checked": [
@@ -409,5 +427,5 @@
       "url": "https://www.newtampaplayers.org/"
     }
   ],
-  "notes": "New: Lakeland Community Theatre posted Main Stage calls for A Gentleman's Guide to Love and Murder (Feb 15–16, 2027) and The Little Mermaid (Apr 26–27, 2027). Big Fish dates still conflict (theater page last showed Feb 7–8; BroadwayWorld still lists Feb 21–22, 2027); Eight O'Clock, Stage West, MAD, Richey Suncoast and Carrollwood Players pages couldn't be fetched directly, so those entries are kept as previously recorded."
+  "notes": "No new audition calls found Dec 20. Added Carrollwood Players' Sister Act and Freaky Friday (from its 2026–27 season brochure) to the watchlist. Big Fish dates still conflict: BroadwayWorld lists Feb 21–22, 2027, and the theater's page (last showed Feb 7–8) couldn't be re-fetched. Eight O'Clock, Stage West and MAD pages couldn't be fetched directly, so those entries are kept as previously recorded."
 }

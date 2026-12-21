@@ -1,8 +1,47 @@
 {
-  "updated": "2026-12-20T00:20:00-05:00",
+  "updated": "2026-12-21T00:09:59-05:00",
   "region": "Community theaters within roughly one hour's drive of Tampa, FL",
   "baritenor_definition": "A baritenor role sits between baritone and tenor: a working range of roughly G2/A2 up to A4–B♭4, with the tessitura living around C3–F4 and the big notes around G4–A4. 'Strong' means the role is a textbook baritenor sing. 'Possible' means it's written for a high baritone or low tenor and a baritenor could likely cover it.",
   "auditions": [
+    {
+      "musical": "Sunshine City (staged reading)",
+      "theater_group": "St. Petersburg City Theatre (Little Theatre)",
+      "city": "St. Petersburg",
+      "audition_dates": [
+        "2027-01-05"
+      ],
+      "audition_text": "Tue Jan 5, 7:00 PM (year not stated on the theater's page; Jan 5 is a Tuesday in 2027 and performances are Mar 2027). The page says sign-ups open \"Dec 2027\", likely a typo for Dec 2026. No audition location given; confirm with the theater.",
+      "show_dates_text": "Mar 6 – 7, 2027",
+      "show_start": "2027-03-06",
+      "show_end": "2027-03-07",
+      "url": "https://spcitytheatre.org/auditions",
+      "roles": [
+        {
+          "role": "Jack",
+          "fit": "strong",
+          "listed_range": "Bari-tenor",
+          "notes": "Male lead, 20s. Publicist who invents outlandish news stories about Sunshine City; the theater itself lists the part as bari-tenor."
+        },
+        {
+          "role": "Larson",
+          "fit": "possible",
+          "listed_range": "Baritone",
+          "notes": "Villain; also plays Fargo, the singing telegram man. No note range posted."
+        },
+        {
+          "role": "Mayor Holliday",
+          "fit": "possible",
+          "listed_range": "Tenor",
+          "notes": "40s/60s. Multi-character track (Douglas Day, Wilby, Eaton and others). No note range posted."
+        },
+        {
+          "role": "Ponce De Leon",
+          "fit": "possible",
+          "listed_range": "Baritone",
+          "notes": "50s/60s. Multi-character track (Oly Bjunn, Czar, Wells, Barry). No note range posted."
+        }
+      ]
+    },
     {
       "musical": "Damn Yankees",
       "theater_group": "Eight O'Clock Theatre",
@@ -173,9 +212,9 @@
         "2026-12-09"
       ],
       "audition_text": "Dec 7, 8 & 9, 2026, 7:00–9:00 PM at Carrollwood Cultural Center, 4537 Lowell Rd (dir. David O'Hara, MD Darrell Huling)",
-      "show_dates_text": "TBA",
-      "show_start": null,
-      "show_end": null,
+      "show_dates_text": "Mar 12 – 21, 2027",
+      "show_start": "2027-03-12",
+      "show_end": "2027-03-21",
       "url": "https://carrollwoodcenter.org/calendar/category/auditions/",
       "roles": [
         {
@@ -235,9 +274,9 @@
         "2027-02-16"
       ],
       "audition_text": "Mon Feb 15 & Tue Feb 16, 2027, 6:30 PM at 121 S Lake Ave, Lakeland. Ages 16–65+; bring sheet music and be ready to sing 16 bars. Callbacks TBA. All roles open.",
-      "show_dates_text": "Opens Apr 9, 2027",
+      "show_dates_text": "Apr 9 – 18, 2027",
       "show_start": "2027-04-09",
-      "show_end": null,
+      "show_end": "2027-04-18",
       "url": "https://lakelandcommunitytheatre.com/?p=3241",
       "roles": [
         {
@@ -263,9 +302,9 @@
         "2027-04-27"
       ],
       "audition_text": "Mon Apr 26 & Tue Apr 27, 2027, 6:30 PM at 121 S Lake Ave, Lakeland. Ages 16–65+; bring sheet music and be ready to sing 16 bars. Callbacks TBA. All roles open.",
-      "show_dates_text": "TBA",
-      "show_start": null,
-      "show_end": null,
+      "show_dates_text": "Jul 16 – 25, 2027",
+      "show_start": "2027-07-16",
+      "show_end": "2027-07-25",
       "url": "https://lakelandcommunitytheatre.com/?p=3241",
       "roles": [
         {
@@ -273,6 +312,40 @@
           "fit": "possible",
           "listed_range": "No breakdown posted; from the show's standard casting",
           "notes": "Romantic lead; high baritone/tenor (\"Her Voice\", \"One Step Closer\")."
+        }
+      ]
+    },
+    {
+      "musical": "Bells Are Ringing",
+      "theater_group": "Francis Wilson Playhouse",
+      "city": "Clearwater",
+      "audition_dates": [
+        "2026-12-06",
+        "2026-12-07"
+      ],
+      "audition_text": "Sun Dec 6 & Mon Dec 7, 2026, 7:00–10:00 PM at 302 Seminole St, Clearwater (dir. Jason Fortner)",
+      "show_dates_text": "Feb 19 – Mar 7, 2027",
+      "show_start": "2027-02-19",
+      "show_end": "2027-03-07",
+      "url": "https://franciswilsonplayhouse.org/auditions/",
+      "roles": [
+        {
+          "role": "Jeff Moss",
+          "fit": "strong",
+          "listed_range": "Baritone",
+          "notes": "Leading, 20s–40s. Playwright and romantic lead (\"Just in Time\", \"Long Before I Knew You\")."
+        },
+        {
+          "role": "J. Sandor Prantz",
+          "fit": "possible",
+          "listed_range": "Tenor",
+          "notes": "40s–60s. Comic bookie with an Austrian accent; character sing."
+        },
+        {
+          "role": "Carl",
+          "fit": "possible",
+          "listed_range": "Tenor",
+          "notes": "20s. Delivery boy; featured."
         }
       ]
     }
@@ -285,7 +358,7 @@
       "show_dates_text": "Feb 19 – 28, 2027",
       "roles": "J.M. Barrie (baritenor lead)",
       "url": "https://www.lakelandcommunitytheatre.com/",
-      "note": "Still no audition notice found on Dec 20 (LCT's events list shows calls only for Gentleman's Guide, The Little Mermaid and plays) — opens Feb 19, 2027, so it may be cast privately."
+      "note": "Still no audition notice found on Dec 21 (LCT's auditions list shows calls only for Gentleman's Guide, The Little Mermaid, Shrek Jr. and plays) — opens Feb 19, 2027, so it may already be cast."
     },
     {
       "musical": "The Producers",
@@ -321,16 +394,7 @@
       "show_dates_text": "May 7 – 23, 2027",
       "roles": "Bobby (baritenor lead), Paul/Peter (high baritone)",
       "url": "https://franciswilsonplayhouse.org/season-97/",
-      "note": "Season 97 closer; no audition notice posted yet."
-    },
-    {
-      "musical": "Bells Are Ringing",
-      "theater_group": "Francis Wilson Playhouse",
-      "city": "Clearwater",
-      "show_dates_text": "Feb 19 – Mar 7, 2027",
-      "roles": "Jeff Moss (baritone/baritenor lead)",
-      "url": "https://franciswilsonplayhouse.org/season-97/",
-      "note": "No audition notice found; may already be cast given the February opening."
+      "note": "Season 97 closer; not yet on the theater's auditions page as of Dec 21."
     },
     {
       "musical": "The Prom",
@@ -358,6 +422,33 @@
       "roles": "Mike (tenor/baritenor love interest), Mr. Blumen (baritone)",
       "url": "https://carrollwoodplayers.org/auditions-2/",
       "note": "In CPT's 2026–27 season brochure; no audition call found on the auditions page, so it may already be cast given the late-February opening."
+    },
+    {
+      "musical": "Godspell",
+      "theater_group": "St. Petersburg City Theatre",
+      "city": "St. Petersburg",
+      "show_dates_text": "Apr 9 – 18, 2027",
+      "roles": "Judas/John the Baptist (baritenor), Jesus (tenor/baritenor)",
+      "url": "https://spcitytheatre.org/mainstage-season",
+      "note": "In the 2026–27 Mainstage season; not yet on the theater's auditions page."
+    },
+    {
+      "musical": "Fiddler on the Roof",
+      "theater_group": "MAD Theatre of Tampa",
+      "city": "Tampa",
+      "show_dates_text": "Jun 10 – 27, 2027",
+      "roles": "Perchik (baritenor), Motel (tenor)",
+      "url": "https://madtheatre.com/fiddler-on-the-roof/",
+      "note": "No audition dates yet; MAD's auditions page says to stay tuned."
+    },
+    {
+      "musical": "Little Shop of Horrors",
+      "theater_group": "Carrollwood Cultural Center",
+      "city": "Tampa",
+      "show_dates_text": "Jul 23 – Aug 1, 2027",
+      "roles": "Seymour (tenor/baritenor), Orin Scrivello (baritone/baritenor)",
+      "url": "https://carrollwoodcenter.org/events/theatre/",
+      "note": "In the 2026–27 theatre season; no audition call posted yet."
     }
   ],
   "groups_checked": [
@@ -384,12 +475,12 @@
     {
       "name": "St. Petersburg City Theatre",
       "city": "St. Petersburg",
-      "url": "https://spcitytheatre.org/"
+      "url": "https://spcitytheatre.org/auditions"
     },
     {
       "name": "Francis Wilson Playhouse",
       "city": "Clearwater",
-      "url": "https://franciswilsonplayhouse.org/"
+      "url": "https://franciswilsonplayhouse.org/auditions/"
     },
     {
       "name": "Richey Suncoast Theatre",
@@ -399,7 +490,7 @@
     {
       "name": "Stage West Playhouse",
       "city": "Spring Hill",
-      "url": "https://stagewestflorida.com/auditions/"
+      "url": "https://stagewestplayhouse.org/auditions/"
     },
     {
       "name": "Lakeland Community Theatre",
@@ -427,5 +518,5 @@
       "url": "https://www.newtampaplayers.org/"
     }
   ],
-  "notes": "No new audition calls found Dec 20. Added Carrollwood Players' Sister Act and Freaky Friday (from its 2026–27 season brochure) to the watchlist. Big Fish dates still conflict: BroadwayWorld lists Feb 21–22, 2027, and the theater's page (last showed Feb 7–8) couldn't be re-fetched. Eight O'Clock, Stage West and MAD pages couldn't be fetched directly, so those entries are kept as previously recorded."
+  "notes": "New: St. Petersburg City Theatre's Sunshine City staged reading (auditions Tue Jan 5) has a male lead posted as bari-tenor; the page's sign-up date looks like a typo, so confirm with the theater. Big Fish: the theater's own page shows Feb 7–8, while BroadwayWorld still lists Feb 21–22, 2027. Stage West's West Side Story (auditions Nov 6–8) and Richey Suncoast's Spelling Bee (Nov 8–9) are past the 30-day window, so they aren't listed. Manatee Performing Arts Center's site returned only an outdated copy with no audition information."
 }

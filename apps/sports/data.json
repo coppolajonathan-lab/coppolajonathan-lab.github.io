@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:22:59-05:00",
+  "updated": "2026-12-21T00:16:03-05:00",
   "teams": [
     {
       "id": "usf",
@@ -84,24 +84,24 @@
       "next_game": { "date": "2026-12-27", "opponent": "@ Bath", "time": "12:30 PM ET" },
       "standings": {
         "title": "PREM table (top 4 reach the semi-finals)",
-        "summary": "Still 1st, but only 1 point clear of Saracens after Saturday's home defeat. Bristol and Harlequins play their round 7 game on Sunday.",
+        "summary": "1st after round 7, 1 point clear of Saracens and 2 clear of Bristol, who went 3rd by beating Harlequins 27–15 on Sunday. Every team has played seven.",
         "cut_line": 4,
         "columns": ["Pos", "Team", "P", "W", "D", "L", "PD", "Pts"],
         "table": [
           [1, "Leicester Tigers", 7, 5, 0, 2, 34, 27],
           [2, "Saracens", 7, 5, 0, 2, 27, 26],
-          [3, "Bath", 7, 4, 0, 3, 37, 22],
-          [4, "Gloucester", 7, 4, 0, 3, 85, 21],
-          [5, "Bristol Bears", 6, 4, 0, 2, 21, 20],
+          [3, "Bristol Bears", 7, 5, 0, 2, 33, 25],
+          [4, "Bath", 7, 4, 0, 3, 37, 22],
+          [5, "Gloucester", 7, 4, 0, 3, 85, 21],
           [6, "Northampton Saints", 7, 3, 1, 3, 31, 20],
           [7, "Sale Sharks", 7, 3, 1, 3, -17, 17],
           [8, "Exeter Chiefs", 7, 1, 2, 4, -37, 15],
-          [9, "Harlequins", 6, 2, 0, 4, -51, 14],
+          [9, "Harlequins", 7, 2, 0, 5, -63, 14],
           [10, "Newcastle", 7, 1, 0, 6, -130, 9]
         ],
         "highlight": "Leicester Tigers"
       },
-      "playoffs": { "label": "PREM semi-finals (top 4)", "probability": 70, "explanation": "Claude's estimate. A first PREM defeat since round 1 (24–31 to Sale, with a losing bonus point) cuts their lead to 1 point, though they're still 5 clear of 5th with eleven rounds left. Next up is a trip to Bath." }
+      "playoffs": { "label": "PREM semi-finals (top 4)", "probability": 70, "explanation": "Claude's estimate. A first PREM defeat since round 1 (24–31 to Sale, with a losing bonus point) cuts their lead to 1 point, though they're still 6 clear of 5th-placed Gloucester with eleven rounds left. Next up is a trip to Bath." }
     },
     {
       "id": "bucs",
@@ -109,28 +109,28 @@
       "sport": "NFL",
       "league": "NFC South",
       "color": "#d50a0a",
-      "record": "5–8",
-      "last_game": { "date": "2026-12-13", "opponent": "Baltimore Ravens", "home": false, "score_for": 33, "score_against": 32, "result": "W", "competition": "Week 14" },
+      "record": "5–9",
+      "last_game": { "date": "2026-12-20", "opponent": "New Orleans Saints", "home": true, "score_for": 20, "score_against": 32, "result": "L", "competition": "Week 15" },
       "recent": [
+        { "date": "2026-12-13", "opponent": "@ Baltimore Ravens", "result": "W", "score": "33–32" },
         { "date": "2026-12-06", "opponent": "Los Angeles Chargers", "result": "W", "score": "20–12" },
         { "date": "2026-11-30", "opponent": "Carolina Panthers", "result": "L", "score": "20–38" },
-        { "date": "2026-11-22", "opponent": "@ Detroit Lions", "result": "L", "score": "21–31" },
-        { "date": "2026-11-08", "opponent": "@ Chicago Bears", "result": "L", "score": "24–27" }
+        { "date": "2026-11-22", "opponent": "@ Detroit Lions", "result": "L", "score": "21–31" }
       ],
-      "next_game": { "date": "2026-12-20", "opponent": "New Orleans Saints", "time": "1:00 PM ET" },
+      "next_game": { "date": "2026-12-27", "opponent": "@ Atlanta Falcons", "time": "1:00 PM ET" },
       "standings": {
         "title": "NFC South",
-        "summary": "2nd in the division, 11th in the NFC. Two games behind Carolina with four to play.",
+        "summary": "2nd in the division, 11th in the NFC. Carolina (8–6) have clinched the NFC South.",
         "columns": ["Team", "W", "L", "Pct", "NFC rank"],
         "table": [
-          ["Carolina Panthers", 7, 6, ".538", 4],
-          ["Tampa Bay Buccaneers", 5, 8, ".385", 11],
-          ["Atlanta Falcons", 3, 10, ".231", 15],
-          ["New Orleans Saints", 3, 10, ".231", 16]
+          ["Carolina Panthers", 8, 6, ".571", 4],
+          ["Tampa Bay Buccaneers", 5, 9, ".357", 11],
+          ["Atlanta Falcons", 4, 10, ".286", 13],
+          ["New Orleans Saints", 4, 10, ".286", 15]
         ],
         "highlight": "Tampa Bay Buccaneers"
       },
-      "playoffs": { "label": "Make playoffs", "probability": 10, "explanation": "playoffpicture.org simulation model (20,000 sims), Dec 15: 10% to make the playoffs, 9% to win the NFC South. Back-to-back wins keep them alive, but they're two games behind Carolina with four left." }
+      "playoffs": { "label": "Make playoffs", "probability": 0, "explanation": "Mathematically eliminated in Week 15. The 32–20 home loss to the Saints, along with Carolina's win over Cincinnati, gave the Panthers the NFC South (Buccaneers.com, Dec 20)." }
     },
     {
       "id": "pats",
@@ -149,17 +149,17 @@
       "next_game": { "date": "2026-12-21", "opponent": "@ Kansas City Chiefs", "time": "8:15 PM ET" },
       "standings": {
         "title": "AFC East",
-        "summary": "2nd in the division, 8th in the AFC: first team out, one game behind the 8–5 Browns and Steelers.",
+        "summary": "2nd in the division, 8th in the AFC: first team out, half a game behind the 8–6 Browns, with Monday's game at Kansas City to come.",
         "columns": ["Team", "W", "L", "Pct", "AFC rank"],
         "table": [
           ["Buffalo Bills", 12, 2, ".857", 1],
           ["New England Patriots", 7, 6, ".538", 8],
-          ["New York Jets", 4, 9, ".308", 11],
-          ["Miami Dolphins", 1, 12, ".077", 16]
+          ["New York Jets", 5, 9, ".357", 11],
+          ["Miami Dolphins", 1, 13, ".071", 16]
         ],
         "highlight": "New England Patriots"
       },
-      "playoffs": { "label": "Make playoffs", "probability": 55, "explanation": "playoffpicture.org simulation model (20,000 sims), Dec 15: 55% to make the playoffs. They're a game out of the 7th seed, with a tough trip to Kansas City next before the Jets, Broncos and Dolphins." }
+      "playoffs": { "label": "Make playoffs", "probability": 54, "explanation": "NFL.com playoff predictor, Dec 20 (via NESN): 54%, up from 42% before Sunday, when the Browns lost and the Steelers tied. It rises to 80% with a win at Kansas City on Monday night and falls to 47% with a loss." }
     }
   ],
   "sources": [
@@ -169,7 +169,11 @@
     { "title": "ESPN — Munster results", "url": "https://africa.espn.com/rugby/results/_/team/25925" },
     { "title": "ESPN — Leicester Tigers results", "url": "https://africa.espn.com/rugby/results/_/team/25903" },
     { "title": "NFL.com — 2026 conference standings", "url": "https://www.nfl.com/standings/conference/2026/reg" },
-    { "title": "playoffpicture.org — NFL playoff odds (Dec 15)", "url": "https://playoffpicture.org/nfl/playoff-picture/" },
+    { "title": "NESN — Patriots playoff odds after Sunday's Week 15 games (Dec 20)", "url": "https://nesn.com/new-england-patriots/news/patriots-playoff-odds-boost-afc-north/c5d3a378b946151ef0591e99" },
+    { "title": "Buccaneers.com — Saints 32, Bucs 20 (Dec 20)", "url": "https://www.buccaneers.com/news/bucs-lose-new-orlenas-saints-week-15-2026-score-32-20" },
+    { "title": "Bleacher Report — NFL conference order after Week 15 SNF", "url": "https://bleacherreport.com/articles/25547535-nfl-playoff-picture-2026-27-and-afc-nfc-bracket-standings-after-week-15-snf" },
+    { "title": "Sky Sports — Gallagher PREM table", "url": "https://www.skysports.com/rugby-union/gallagher-prem/table" },
+    { "title": "Sky Sports — Bristol 27–15 Harlequins (Dec 20)", "url": "https://www.skysports.com/rugby-union/news/13626173/prem-rugby-james-williams-stars-as-bristol-bears-edge-past-harlequins-to-climb-up-to-third-in-table" },
     { "title": "Pro Football Reference — Patriots 2026 game log", "url": "https://www.pro-football-reference.com/teams/nwe/2026/gamelog" },
     { "title": "Bay News 9 — USF bowl snub despite 7–5 record", "url": "https://baynews9.com/fl/tampa/sports/2026/12/10/usf-speaks-on-bowl-game-snub-despite-7-5-record" },
     { "title": "ESPN (UK) — Gallagher PREM table 2026–27", "url": "https://www.espn.co.uk/rugby/table/_/league/267979" },

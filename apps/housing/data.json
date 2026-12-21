@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:50:00-05:00",
+  "updated": "2026-12-21T00:13:08-05:00",
   "area": "Brandon, FL (Hillsborough County)",
   "property": "3 bed / 2 bath",
   "rent": {
@@ -20,27 +20,29 @@
     "observations": [
       { "source": "Momentum Research (MLS)", "value": 367500, "as_of": "Dec 2026", "url": "https://movewithmomentum.com/market/brandon/" },
       { "source": "TopHap — ZIP 33511", "value": 367000, "as_of": "Aug 2026 (not refreshed)", "url": "https://os.tophap.com/api/reports/geo/zip/33511" },
-      { "source": "Horizon Palm Realty", "value": 369900, "as_of": "Dec 2026", "url": "https://horizonpalmrealty.com/market/brandon-fl" }
+      { "source": "Horizon Palm Realty", "value": 370000, "as_of": "Dec 2026", "url": "https://horizonpalmrealty.com/market/brandon-fl" }
     ],
-    "trend_note": "Prices are flat to slightly down (Momentum −2.0% YoY; ZIP 33511 −3.9%). Homes go under contract in about 40 days, with about 3.9 months of supply."
+    "trend_note": "Prices are flat to slightly down (Momentum −2.0% YoY; ZIP 33511 −3.9%). Homes go under contract in about 39 days, with about 4.0 months of supply."
   },
   "assumptions": {
     "rate_pct": 4.5,
     "term_years": 30,
     "default_down_pct": 20,
     "property_tax_mills": 15.73,
-    "homestead_exemption": 50000,
+    "homestead_exemption": 51411,
     "insurance_annual": 2425,
     "pmi_annual_pct": 0.5,
     "hoa_monthly": 0,
     "notes": [
-      { "text": "Property tax: Hillsborough County's 2025 total millage is about 15.73 mills, applied after a ~$50k homestead exemption.", "url": "https://movewithmomentum.com/florida-property-tax/hillsborough" },
+      { "text": "Property tax: Hillsborough County's 2025 total millage is about 15.73 mills, applied after the homestead exemption.", "url": "https://movewithmomentum.com/florida-property-tax/hillsborough" },
+      { "text": "Homestead exemption: up to $51,411 for tax year 2026 ($25,000 on all taxes plus $26,411 on non-school taxes; this estimate applies the full amount to all taxes). Voters approved Amendment 3, which raises the non-school exemption to up to $150,000 on Jan 1, 2027 and $250,000 on Jan 1, 2028 for eligible Florida residents. That increase is not in this estimate.", "url": "https://paproapp.vcgov.org/info/amendment3" },
       { "text": "Insurance: average Citizens premium for Hillsborough County, 2026 approved rate ($2,425/yr).", "url": "https://movewithmomentum.com/home-insurance-cost-lithia" },
       { "text": "The 4.5% rate is your fixed what-if rate, not today's market rate. PMI is assumed at 0.5%/yr when the down payment is under 20%.", "url": null }
     ]
   },
   "history": [
     { "week": "2026-11-16", "rent": 2135, "price": 374000 },
-    { "week": "2026-12-14", "rent": 2135, "price": 367500 }
+    { "week": "2026-12-14", "rent": 2135, "price": 367500 },
+    { "week": "2026-12-21", "rent": 2135, "price": 367500 }
   ]
 }

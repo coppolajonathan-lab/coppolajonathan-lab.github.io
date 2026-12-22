@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:16:03-05:00",
+  "updated": "2026-12-22T00:20:00-05:00",
   "teams": [
     {
       "id": "usf",
@@ -138,28 +138,28 @@
       "sport": "NFL",
       "league": "AFC East",
       "color": "#2f5d9a",
-      "record": "7–6",
-      "last_game": { "date": "2026-12-10", "opponent": "Minnesota Vikings", "home": true, "score_for": 9, "score_against": 10, "result": "L", "competition": "Thursday Night Football" },
+      "record": "8–6",
+      "last_game": { "date": "2026-12-21", "opponent": "Kansas City Chiefs", "home": false, "score_for": 23, "score_against": 20, "result": "W", "competition": "Monday Night Football" },
       "recent": [
+        { "date": "2026-12-10", "opponent": "Minnesota Vikings", "result": "L", "score": "9–10" },
         { "date": "2026-12-06", "opponent": "Buffalo Bills", "result": "W", "score": "26–24" },
         { "date": "2026-11-29", "opponent": "@ Los Angeles Chargers", "result": "W", "score": "35–10" },
-        { "date": "2026-11-15", "opponent": "@ Detroit Lions", "result": "L", "score": "10–35" },
-        { "date": "2026-11-08", "opponent": "Green Bay Packers", "result": "L", "score": "27–45" }
+        { "date": "2026-11-15", "opponent": "@ Detroit Lions", "result": "L", "score": "10–35" }
       ],
-      "next_game": { "date": "2026-12-21", "opponent": "@ Kansas City Chiefs", "time": "8:15 PM ET" },
+      "next_game": { "date": "2026-12-27", "opponent": "@ New York Jets", "time": "1:00 PM ET" },
       "standings": {
         "title": "AFC East",
-        "summary": "2nd in the division, 8th in the AFC: first team out, half a game behind the 8–6 Browns, with Monday's game at Kansas City to come.",
+        "summary": "2nd in the division, 7th in the AFC: into the last wild-card spot after Monday's 23–20 win at Kansas City, ahead of the 8–6 Browns on conference record (8–1). Buffalo have clinched the AFC East.",
         "columns": ["Team", "W", "L", "Pct", "AFC rank"],
         "table": [
           ["Buffalo Bills", 12, 2, ".857", 1],
-          ["New England Patriots", 7, 6, ".538", 8],
+          ["New England Patriots", 8, 6, ".571", 7],
           ["New York Jets", 5, 9, ".357", 11],
           ["Miami Dolphins", 1, 13, ".071", 16]
         ],
         "highlight": "New England Patriots"
       },
-      "playoffs": { "label": "Make playoffs", "probability": 54, "explanation": "NFL.com playoff predictor, Dec 20 (via NESN): 54%, up from 42% before Sunday, when the Browns lost and the Steelers tied. It rises to 80% with a win at Kansas City on Monday night and falls to 47% with a loss." }
+      "playoffs": { "label": "Make playoffs", "probability": 81, "explanation": "Pro Football Network Playoff Meter, Dec 22: 80.5%, up from 57.0% before the 23–20 win at Kansas City. Three games left: at the Jets, then the Broncos and Dolphins at home." }
     }
   ],
   "sources": [
@@ -183,6 +183,9 @@
     { "title": "Dave.sport — Sale stun Leicester 31–24 (Dec 19)", "url": "https://dave.sport/news/leicester-24-31-sale-match-report" },
     { "title": "RugbyPass — URC table 2026/27", "url": "https://www.rugbypass.com/live/bulls-vs-sharks/table" },
     { "title": "ESPN Brasil — Gallagher PREM table 2026–27", "url": "https://www.espn.com.br/rugby/classificacao/_/liga/267979/ordenar/gamesbye" },
-    { "title": "theScore — Bills 34, Bears 28 (Dec 19)", "url": "https://www.thescore.com/nfl/event/140787" }
+    { "title": "theScore — Bills 34, Bears 28 (Dec 19)", "url": "https://www.thescore.com/nfl/event/140787" },
+    { "title": "theScore — Patriots 23, Chiefs 20 (Dec 21)", "url": "https://www.thescore.com/nfl/event/140800" },
+    { "title": "Pro Football Network — Patriots move into AFC's 7th seed after MNF win", "url": "https://www.profootballnetwork.com/patriots-playoff-picture-week-15-2026/" },
+    { "title": "ESPN — Patriots 2026 schedule", "url": "https://www.espn.com/nfl/team/schedule/_/name/NE" }
   ]
 }

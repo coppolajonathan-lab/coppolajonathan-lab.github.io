@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T00:15:00-05:00",
+  "updated": "2026-12-27T00:15:00-05:00",
   "region": "Community theaters within roughly one hour's drive of Tampa, FL",
   "baritenor_definition": "A baritenor role sits between baritone and tenor: a working range of roughly G2/A2 up to A4–B♭4, with the tessitura living around C3–F4 and the big notes around G4–A4. 'Strong' means the role is a textbook baritenor sing. 'Possible' means it's written for a high baritone or low tenor and a baritenor could likely cover it.",
   "auditions": [
@@ -125,6 +125,40 @@
           "fit": "possible",
           "listed_range": "Listed as \"Soprano, C3–F#4\" (typo on page)",
           "notes": "Featured, 30–45. Bully/rival; baritone line."
+        }
+      ]
+    },
+    {
+      "musical": "Sister Act",
+      "theater_group": "Carrollwood Players Theatre",
+      "city": "Tampa",
+      "audition_dates": [
+        "2027-02-21",
+        "2027-02-22"
+      ],
+      "audition_text": "Feb 21 & 22 (year not stated on CPT's auditions page; the show runs May–Jun 2027, so 2027). Dates only so far: the full notice with times, roles and forms usually goes up 30–45 days ahead. Note: BroadwayWorld lists Eight O'Clock's Big Fish auditions on the same Feb 21–22 dates.",
+      "show_dates_text": "May 14 – Jun 5, 2027 (Mainstage)",
+      "show_start": "2027-05-14",
+      "show_end": "2027-06-05",
+      "url": "https://carrollwoodplayers.org/auditions-2/",
+      "roles": [
+        {
+          "role": "Eddie Souther",
+          "fit": "strong",
+          "listed_range": "No breakdown posted; from the show's standard casting",
+          "notes": "Shy cop and romantic lead (\"I Could Be That Guy\"); classic baritenor sing."
+        },
+        {
+          "role": "Curtis Jackson",
+          "fit": "possible",
+          "listed_range": "No breakdown posted; from the show's standard casting",
+          "notes": "Villain/gangster boyfriend (\"When I Find My Baby\"); baritone with a smooth R&B line."
+        },
+        {
+          "role": "TJ",
+          "fit": "possible",
+          "listed_range": "No breakdown posted; from the show's standard casting",
+          "notes": "Curtis's henchman; featured in \"Lady in the Long Black Dress\", often sung high."
         }
       ]
     },
@@ -406,15 +440,6 @@
       "note": "Listed in the Players' 97th season; no audition notice yet."
     },
     {
-      "musical": "Sister Act",
-      "theater_group": "Carrollwood Players Theatre",
-      "city": "Tampa",
-      "show_dates_text": "May 14 – Jun 5, 2027 (Mainstage)",
-      "roles": "Eddie Souther (baritenor), Curtis Jackson (baritone)",
-      "url": "https://carrollwoodplayers.org/auditions-2/",
-      "note": "In CPT's 2026–27 season brochure; not yet on the auditions page, which lists calls only through Feb 7–8 (calls go live 30–45 days ahead)."
-    },
-    {
       "musical": "Freaky Friday",
       "theater_group": "Carrollwood Players Theatre",
       "city": "Tampa",
@@ -527,5 +552,5 @@
       "url": "https://www.newtampaplayers.org/"
     }
   ],
-  "notes": "No new musical calls found on Dec 26; searches across the theater list and aggregators turned up only past-season notices. Sunshine City (SPCT, Tue Jan 5) is still the only call in the next 14 days, with its male lead posted as bari-tenor. BroadwayWorld's Big Fish listing still shows Feb 21–22, 2027 versus Feb 7–8 last seen on Eight O'Clock's page. The Eight O'Clock, SPCT and Theatre Winter Haven audition pages couldn't be fetched today, so those entries are carried over."
+  "notes": "New: Carrollwood Players' auditions page now lists Sister Act auditions Feb 21–22 (dates only; Eddie Souther is a strong baritenor lead), the same dates BroadwayWorld still shows for Eight O'Clock's Big Fish (the theater's own page last showed Feb 7–8). Sunshine City (SPCT, Tue Jan 5) remains the only call in the next 14 days; the Eight O'Clock, SPCT, Lakeland and Francis Wilson pages couldn't be fetched today, so those entries are carried over."
 }

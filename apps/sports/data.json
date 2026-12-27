@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T00:10:32-05:00",
+  "updated": "2026-12-27T00:31:00-05:00",
   "teams": [
     {
       "id": "usf",
@@ -41,7 +41,7 @@
       "next_game": { "date": "2026-12-27", "opponent": "Leinster", "time": "2:45 PM ET" },
       "standings": {
         "title": "URC table (top 8 reach the quarter-finals)",
-        "summary": "9th of 16 after round 7, level on 19 points with 8th-placed Cardiff but behind them on wins. Round 7 is complete, so every team has played seven.",
+        "summary": "9th of 16 after round 7. Round 8 began on Boxing Day: Dragons beat 8th-placed Cardiff at Rodney Parade, but Cardiff's losing bonus point takes them to 20, one ahead of Munster, and Ospreys won a bonus-point derby against Scarlets. The table below is still as after round 7; Munster host Leinster on Sunday.",
         "cut_line": 8,
         "columns": ["Pos", "Team", "P", "W", "D", "L", "PD", "Pts"],
         "table": [
@@ -65,7 +65,7 @@
         "highlight": "Munster",
         "order_note": "Order by points; ties broken by wins then points difference. Table from RugbyPass after round 7 (all teams on 7 played)."
       },
-      "playoffs": { "label": "URC quarter-finals (top 8)", "probability": 45, "explanation": "Claude's estimate. Munster's 10–0 win was followed by bonus-point wins for Connacht and Cardiff, which pushed them to 9th, just outside the cut on wins. Leinster, top of the table, visit next, with 11 rounds left." }
+      "playoffs": { "label": "URC quarter-finals (top 8)", "probability": 45, "explanation": "Claude's estimate. Munster sit 9th, just outside the cut on wins, after a 10–0 win over Scarlets. Cardiff picked up a losing bonus point at Dragons on Boxing Day to stay one point ahead. League leaders Leinster visit Thomond Park next, with 11 rounds left." }
     },
     {
       "id": "leicester",
@@ -84,24 +84,24 @@
       "next_game": { "date": "2026-12-27", "opponent": "@ Bath", "time": "12:30 PM ET" },
       "standings": {
         "title": "PREM table (top 4 reach the semi-finals)",
-        "summary": "1st after round 7, 1 point clear of Saracens and 2 clear of Bristol, who went 3rd by beating Harlequins 27–15 on Sunday. Every team has played seven.",
+        "summary": "2nd after Bristol's six-try 36–14 win over Newcastle on Boxing Day put the Bears top on 30 points with a game more played. Gloucester's bonus-point 29–26 win at Sale lifts them 3rd, level on 26 points with Saracens. Leicester have played seven; Bristol, Gloucester, Sale and Newcastle have played eight.",
         "cut_line": 4,
         "columns": ["Pos", "Team", "P", "W", "D", "L", "PD", "Pts"],
         "table": [
-          [1, "Leicester Tigers", 7, 5, 0, 2, 34, 27],
-          [2, "Saracens", 7, 5, 0, 2, 27, 26],
-          [3, "Bristol Bears", 7, 5, 0, 2, 33, 25],
-          [4, "Bath", 7, 4, 0, 3, 37, 22],
-          [5, "Gloucester", 7, 4, 0, 3, 85, 21],
+          [1, "Bristol Bears", 8, 6, 0, 2, 55, 30],
+          [2, "Leicester Tigers", 7, 5, 0, 2, 34, 27],
+          [3, "Gloucester", 8, 5, 0, 3, 88, 26],
+          [4, "Saracens", 7, 5, 0, 2, 27, 26],
+          [5, "Bath", 7, 4, 0, 3, 37, 22],
           [6, "Northampton Saints", 7, 3, 1, 3, 31, 20],
-          [7, "Sale Sharks", 7, 3, 1, 3, -17, 17],
+          [7, "Sale Sharks", 8, 3, 1, 4, -20, 19],
           [8, "Exeter Chiefs", 7, 1, 2, 4, -37, 15],
           [9, "Harlequins", 7, 2, 0, 5, -63, 14],
-          [10, "Newcastle", 7, 1, 0, 6, -130, 9]
+          [10, "Newcastle", 8, 1, 0, 7, -152, 9]
         ],
         "highlight": "Leicester Tigers"
       },
-      "playoffs": { "label": "PREM semi-finals (top 4)", "probability": 70, "explanation": "Claude's estimate. A first PREM defeat since round 1 (24–31 to Sale, with a losing bonus point) cuts their lead to 1 point, though they're still 6 clear of 5th-placed Gloucester with eleven rounds left. Next up is a trip to Bath." }
+      "playoffs": { "label": "PREM semi-finals (top 4)", "probability": 70, "explanation": "Claude's estimate. Leicester dropped to 2nd on Boxing Day when Bristol won with a bonus point, but they have a game in hand and sit 5 clear of 5th-placed Bath with eleven rounds left. Up next is a trip to Bath on Sunday." }
     },
     {
       "id": "bucs",
@@ -159,7 +159,7 @@
         ],
         "highlight": "New England Patriots"
       },
-      "playoffs": { "label": "Make playoffs", "probability": 81, "explanation": "Pro Football Network Playoff Meter, Dec 22: 80.5%, up from 57.0% before the 23–20 win at Kansas City. Three games left: at the Jets, then the Broncos and Dolphins at home." }
+      "playoffs": { "label": "Make playoffs", "probability": 81, "explanation": "Pro Football Network Playoff Meter, Dec 26 (11:39 PM ET): 80.6%, little changed after Saturday's games, including the Bengals' 41–23 win at Indianapolis. Three games left: at the Jets, then the Broncos and Dolphins at home." }
     }
   ],
   "sources": [
@@ -188,6 +188,11 @@
     { "title": "Pro Football Network — Patriots move into AFC's 7th seed after MNF win", "url": "https://www.profootballnetwork.com/patriots-playoff-picture-week-15-2026/" },
     { "title": "ESPN — Patriots 2026 schedule", "url": "https://www.espn.com/nfl/team/schedule/_/name/NE" },
     { "title": "KOGO — Bears, Bills, Seahawks earn Christmas Day wins (Dec 25)", "url": "https://kogo.iheart.com/content/2026-12-26-bears-bills-seahawks-earn-christmas-day-wins/" },
-    { "title": "Bleacher Report — NFL playoff picture after Christmas games", "url": "https://bleacherreport.com/articles/25548960-nfl-playoff-picture-2026-27-standings-bracket-scenarios-after-christmas-games" }
+    { "title": "Bleacher Report — NFL playoff picture after Christmas games", "url": "https://bleacherreport.com/articles/25548960-nfl-playoff-picture-2026-27-standings-bracket-scenarios-after-christmas-games" },
+    { "title": "RugbyPass — Bristol move top with comfortable win over Newcastle (Dec 26)", "url": "https://www.rugbypass.com/news/bristol-move-top-with-comfortable-win-over-newcastle/" },
+    { "title": "RocketNews — The Prem: Sale 26–29 Gloucester (Dec 26)", "url": "https://rocketnews.com/2026/12/the-prem-sale-26-29-gloucester-cherry-and-whites-go-third-in-table/" },
+    { "title": "Yahoo Sports — Dragons end 22-game losing streak against Cardiff (Dec 26)", "url": "https://sports.yahoo.com/general/articles/dragons-end-22-game-losing-171714741.html" },
+    { "title": "RocketNews — Ospreys 45–20 Scarlets (Dec 26)", "url": "https://rocketnews.com/2026/12/ospreys-45-20-scarlets-sam-parry-hat-trick-inspires-home-urc-win/" },
+    { "title": "Pro Football Network — Patriots Playoff Meter", "url": "https://www.profootballnetwork.com/nfl-hq/teams/new-england-patriots/playoff-meter" }
   ]
 }

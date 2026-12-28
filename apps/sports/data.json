@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:31:00-05:00",
+  "updated": "2026-12-28T00:22:00-05:00",
   "teams": [
     {
       "id": "usf",
@@ -30,42 +30,42 @@
       "sport": "Rugby union",
       "league": "United Rugby Championship 2026–27",
       "color": "#c8102e",
-      "record": "W3 D1 L3 · 19 pts",
-      "last_game": { "date": "2026-12-18", "opponent": "Scarlets", "home": true, "score_for": 10, "score_against": 0, "result": "W", "competition": "URC (Virgin Media Park, Cork)" },
+      "record": "W4 D1 L3 · 23 pts",
+      "last_game": { "date": "2026-12-27", "opponent": "Leinster", "home": true, "score_for": 24, "score_against": 7, "result": "W", "competition": "URC (Thomond Park, Limerick)" },
       "recent": [
+        { "date": "2026-12-18", "opponent": "Scarlets", "result": "W", "score": "10–0" },
         { "date": "2026-12-12", "opponent": "@ Bristol Bears", "result": "W", "score": "15–14", "competition": "Champions Cup" },
         { "date": "2026-12-05", "opponent": "@ Zebre", "result": "W", "score": "26–5" },
-        { "date": "2026-10-31", "opponent": "Sharks", "result": "L", "score": "3–15" },
-        { "date": "2026-10-24", "opponent": "@ Leinster", "result": "L", "score": "18–24" }
+        { "date": "2026-10-31", "opponent": "Sharks", "result": "L", "score": "3–15" }
       ],
-      "next_game": { "date": "2026-12-27", "opponent": "Leinster", "time": "2:45 PM ET" },
+      "next_game": { "date": "2027-01-02", "opponent": "@ Connacht", "time": "12:15 PM ET" },
       "standings": {
         "title": "URC table (top 8 reach the quarter-finals)",
-        "summary": "9th of 16 after round 7. Round 8 began on Boxing Day: Dragons beat 8th-placed Cardiff at Rodney Parade, but Cardiff's losing bonus point takes them to 20, one ahead of Munster, and Ospreys won a bonus-point derby against Scarlets. The table below is still as after round 7; Munster host Leinster on Sunday.",
+        "summary": "8th of 16 after round 8, back inside the top eight. A three-try 24–7 win over leaders Leinster at Thomond Park (Munster's fourth win in a row) lifts them to 23, one behind Ulster and one ahead of Benetton. The South African sides have a game in hand.",
         "cut_line": 8,
         "columns": ["Pos", "Team", "P", "W", "D", "L", "PD", "Pts"],
         "table": [
-          [1, "Leinster", 7, 5, 0, 2, 131, 28],
-          [2, "Stormers", 7, 5, 0, 2, 93, 27],
-          [3, "Bulls", 7, 5, 0, 2, 108, 26],
-          [4, "Edinburgh", 7, 5, 0, 2, 30, 26],
-          [5, "Glasgow Warriors", 7, 4, 2, 1, 11, 25],
+          [1, "Glasgow Warriors", 8, 5, 2, 1, 16, 30],
+          [2, "Leinster", 8, 5, 0, 3, 114, 28],
+          [3, "Stormers", 7, 5, 0, 2, 93, 27],
+          [4, "Edinburgh", 8, 5, 0, 3, 25, 27],
+          [5, "Bulls", 7, 5, 0, 2, 108, 26],
           [6, "Sharks", 7, 5, 0, 2, 38, 24],
-          [7, "Connacht", 7, 4, 0, 3, -39, 20],
-          [8, "Cardiff", 7, 4, 0, 3, 7, 19],
-          [9, "Munster", 7, 3, 1, 3, 11, 19],
-          [10, "Ulster", 7, 2, 2, 3, 7, 19],
-          [11, "Benetton", 7, 2, 2, 3, 15, 17],
-          [12, "Dragons", 7, 2, 1, 4, -7, 15],
-          [13, "Lions", 7, 3, 0, 4, -88, 14],
-          [14, "Ospreys", 7, 2, 0, 5, -109, 11],
-          [15, "Scarlets", 7, 1, 0, 6, -77, 10],
-          [16, "Zebre", 7, 0, 0, 7, -131, 3]
+          [7, "Ulster", 8, 3, 2, 3, 29, 24],
+          [8, "Munster", 8, 4, 1, 3, 28, 23],
+          [9, "Benetton", 8, 3, 2, 3, 32, 22],
+          [10, "Cardiff", 8, 4, 0, 4, 4, 20],
+          [11, "Connacht", 8, 4, 0, 4, -61, 20],
+          [12, "Dragons", 8, 3, 1, 4, -4, 19],
+          [13, "Ospreys", 8, 3, 0, 5, -84, 16],
+          [14, "Lions", 7, 3, 0, 4, -88, 14],
+          [15, "Scarlets", 8, 1, 0, 7, -102, 10],
+          [16, "Zebre", 8, 0, 0, 8, -148, 3]
         ],
         "highlight": "Munster",
-        "order_note": "Order by points; ties broken by wins then points difference. Table from RugbyPass after round 7 (all teams on 7 played)."
+        "order_note": "Order by points; ties broken by wins then points difference. Table from ESPN after round 8 (the South African sides have played 7, everyone else 8)."
       },
-      "playoffs": { "label": "URC quarter-finals (top 8)", "probability": 45, "explanation": "Claude's estimate. Munster sit 9th, just outside the cut on wins, after a 10–0 win over Scarlets. Cardiff picked up a losing bonus point at Dragons on Boxing Day to stay one point ahead. League leaders Leinster visit Thomond Park next, with 11 rounds left." }
+      "playoffs": { "label": "URC quarter-finals (top 8)", "probability": 55, "explanation": "Claude's estimate. Munster are 8th, just inside the cut, after beating Leinster 24–7 for a fourth straight win, but only two points cover 7th to 9th. They go to Connacht on Saturday, with ten rounds left." }
     },
     {
       "id": "leicester",
@@ -73,35 +73,35 @@
       "sport": "Rugby union",
       "league": "Gallagher PREM 2026–27",
       "color": "#00553f",
-      "record": "W5 L2 · 27 pts",
-      "last_game": { "date": "2026-12-19", "opponent": "Sale Sharks", "home": true, "score_for": 24, "score_against": 31, "result": "L", "competition": "PREM (Welford Road)" },
+      "record": "W6 L2 · 32 pts",
+      "last_game": { "date": "2026-12-27", "opponent": "Bath", "home": false, "score_for": 27, "score_against": 12, "result": "W", "competition": "PREM (Recreation Ground)" },
       "recent": [
+        { "date": "2026-12-19", "opponent": "Sale Sharks", "result": "L", "score": "24–31" },
         { "date": "2026-12-12", "opponent": "Clermont Auvergne", "result": "W", "score": "28–14", "competition": "Champions Cup" },
         { "date": "2026-12-05", "opponent": "@ Harlequins", "result": "W", "score": "32–28" },
-        { "date": "2026-10-30", "opponent": "@ Bristol Bears", "result": "W", "score": "22–16" },
-        { "date": "2026-10-24", "opponent": "Northampton Saints", "result": "W", "score": "28–7" }
+        { "date": "2026-10-30", "opponent": "@ Bristol Bears", "result": "W", "score": "22–16" }
       ],
-      "next_game": { "date": "2026-12-27", "opponent": "@ Bath", "time": "12:30 PM ET" },
+      "next_game": { "date": "2027-01-02", "opponent": "@ Exeter Chiefs", "time": "Kick-off TBC" },
       "standings": {
         "title": "PREM table (top 4 reach the semi-finals)",
-        "summary": "2nd after Bristol's six-try 36–14 win over Newcastle on Boxing Day put the Bears top on 30 points with a game more played. Gloucester's bonus-point 29–26 win at Sale lifts them 3rd, level on 26 points with Saracens. Leicester have played seven; Bristol, Gloucester, Sale and Newcastle have played eight.",
+        "summary": "Back to 1st, two points clear of Bristol, after scoring four first-half tries in a bonus-point 27–12 win at Bath. Exeter edged Saracens 20–19, and Saracens' losing bonus point moves them 3rd. Harlequins host Northampton on Monday to finish round 8.",
         "cut_line": 4,
         "columns": ["Pos", "Team", "P", "W", "D", "L", "PD", "Pts"],
         "table": [
-          [1, "Bristol Bears", 8, 6, 0, 2, 55, 30],
-          [2, "Leicester Tigers", 7, 5, 0, 2, 34, 27],
-          [3, "Gloucester", 8, 5, 0, 3, 88, 26],
-          [4, "Saracens", 7, 5, 0, 2, 27, 26],
-          [5, "Bath", 7, 4, 0, 3, 37, 22],
+          [1, "Leicester Tigers", 8, 6, 0, 2, 49, 32],
+          [2, "Bristol Bears", 8, 6, 0, 2, 55, 30],
+          [3, "Saracens", 8, 5, 0, 3, 26, 27],
+          [4, "Gloucester", 8, 5, 0, 3, 88, 26],
+          [5, "Bath", 8, 4, 0, 4, 22, 22],
           [6, "Northampton Saints", 7, 3, 1, 3, 31, 20],
           [7, "Sale Sharks", 8, 3, 1, 4, -20, 19],
-          [8, "Exeter Chiefs", 7, 1, 2, 4, -37, 15],
+          [8, "Exeter Chiefs", 8, 2, 2, 4, -36, 19],
           [9, "Harlequins", 7, 2, 0, 5, -63, 14],
           [10, "Newcastle", 8, 1, 0, 7, -152, 9]
         ],
         "highlight": "Leicester Tigers"
       },
-      "playoffs": { "label": "PREM semi-finals (top 4)", "probability": 70, "explanation": "Claude's estimate. Leicester dropped to 2nd on Boxing Day when Bristol won with a bonus point, but they have a game in hand and sit 5 clear of 5th-placed Bath with eleven rounds left. Up next is a trip to Bath on Sunday." }
+      "playoffs": { "label": "PREM semi-finals (top 4)", "probability": 80, "explanation": "Claude's estimate. Leicester top the table after a bonus-point win at Bath and sit 10 points clear of 5th-placed Bath, with ten rounds left. Next is a trip to Exeter on Saturday." }
     },
     {
       "id": "bucs",
@@ -109,28 +109,28 @@
       "sport": "NFL",
       "league": "NFC South",
       "color": "#d50a0a",
-      "record": "5–9",
-      "last_game": { "date": "2026-12-20", "opponent": "New Orleans Saints", "home": true, "score_for": 20, "score_against": 32, "result": "L", "competition": "Week 15" },
+      "record": "6–9",
+      "last_game": { "date": "2026-12-27", "opponent": "Atlanta Falcons", "home": false, "score_for": 26, "score_against": 9, "result": "W", "competition": "Week 16" },
       "recent": [
+        { "date": "2026-12-20", "opponent": "New Orleans Saints", "result": "L", "score": "20–32" },
         { "date": "2026-12-13", "opponent": "@ Baltimore Ravens", "result": "W", "score": "33–32" },
         { "date": "2026-12-06", "opponent": "Los Angeles Chargers", "result": "W", "score": "20–12" },
-        { "date": "2026-11-30", "opponent": "Carolina Panthers", "result": "L", "score": "20–38" },
-        { "date": "2026-11-22", "opponent": "@ Detroit Lions", "result": "L", "score": "21–31" }
+        { "date": "2026-11-30", "opponent": "Carolina Panthers", "result": "L", "score": "20–38" }
       ],
-      "next_game": { "date": "2026-12-27", "opponent": "@ Atlanta Falcons", "time": "1:00 PM ET" },
+      "next_game": { "date": "2027-01-03", "opponent": "Los Angeles Rams", "time": "1:00 PM ET" },
       "standings": {
         "title": "NFC South",
-        "summary": "2nd in the division, 11th in the NFC. Carolina (8–6) have clinched the NFC South.",
+        "summary": "2nd in the division, 11th in the NFC, after a 26–9 win at Atlanta completed a season sweep of the Falcons. Carolina (9–6) have clinched the NFC South.",
         "columns": ["Team", "W", "L", "Pct", "NFC rank"],
         "table": [
-          ["Carolina Panthers", 8, 6, ".571", 4],
-          ["Tampa Bay Buccaneers", 5, 9, ".357", 11],
-          ["Atlanta Falcons", 4, 10, ".286", 13],
-          ["New Orleans Saints", 4, 10, ".286", 15]
+          ["Carolina Panthers", 9, 6, ".600", 4],
+          ["Tampa Bay Buccaneers", 6, 9, ".400", 11],
+          ["New Orleans Saints", 5, 10, ".333", 13],
+          ["Atlanta Falcons", 4, 11, ".267", 14]
         ],
         "highlight": "Tampa Bay Buccaneers"
       },
-      "playoffs": { "label": "Make playoffs", "probability": 0, "explanation": "Mathematically eliminated in Week 15. The 32–20 home loss to the Saints, along with Carolina's win over Cincinnati, gave the Panthers the NFC South (Buccaneers.com, Dec 20)." }
+      "playoffs": { "label": "Make playoffs", "probability": 0, "explanation": "Mathematically eliminated in Week 15 (Buccaneers.com, Dec 20). The 26–9 win at Atlanta doesn't change that." }
     },
     {
       "id": "pats",
@@ -138,28 +138,28 @@
       "sport": "NFL",
       "league": "AFC East",
       "color": "#2f5d9a",
-      "record": "8–6",
-      "last_game": { "date": "2026-12-21", "opponent": "Kansas City Chiefs", "home": false, "score_for": 23, "score_against": 20, "result": "W", "competition": "Monday Night Football" },
+      "record": "8–7",
+      "last_game": { "date": "2026-12-27", "opponent": "New York Jets", "home": false, "score_for": 0, "score_against": 34, "result": "L", "competition": "Week 16" },
       "recent": [
+        { "date": "2026-12-21", "opponent": "@ Kansas City Chiefs", "result": "W", "score": "23–20" },
         { "date": "2026-12-10", "opponent": "Minnesota Vikings", "result": "L", "score": "9–10" },
         { "date": "2026-12-06", "opponent": "Buffalo Bills", "result": "W", "score": "26–24" },
-        { "date": "2026-11-29", "opponent": "@ Los Angeles Chargers", "result": "W", "score": "35–10" },
-        { "date": "2026-11-15", "opponent": "@ Detroit Lions", "result": "L", "score": "10–35" }
+        { "date": "2026-11-29", "opponent": "@ Los Angeles Chargers", "result": "W", "score": "35–10" }
       ],
-      "next_game": { "date": "2026-12-27", "opponent": "@ New York Jets", "time": "1:00 PM ET" },
+      "next_game": { "date": "2027-01-03", "opponent": "Denver Broncos", "time": "Sunday Night Football" },
       "standings": {
         "title": "AFC East",
-        "summary": "2nd in the division, 7th in the AFC: into the last wild-card spot after Monday's 23–20 win at Kansas City, ahead of the 8–6 Browns on conference record (8–1). Buffalo (13–2 after a 24–20 Christmas win at Denver) have clinched the AFC East.",
+        "summary": "2nd in the division, 7th in the AFC. They still hold the last wild-card spot after a 34–0 loss at the Jets, ahead of the 8–7 Browns on a tiebreak. Buffalo (13–2) have clinched the AFC East.",
         "columns": ["Team", "W", "L", "Pct", "AFC rank"],
         "table": [
           ["Buffalo Bills", 13, 2, ".867", 1],
-          ["New England Patriots", 8, 6, ".571", 7],
-          ["New York Jets", 5, 9, ".357", 11],
-          ["Miami Dolphins", 1, 13, ".071", 16]
+          ["New England Patriots", 8, 7, ".533", 7],
+          ["New York Jets", 6, 9, ".400", 9],
+          ["Miami Dolphins", 1, 14, ".067", 16]
         ],
         "highlight": "New England Patriots"
       },
-      "playoffs": { "label": "Make playoffs", "probability": 81, "explanation": "Pro Football Network Playoff Meter, Dec 26 (11:39 PM ET): 80.6%, little changed after Saturday's games, including the Bengals' 41–23 win at Indianapolis. Three games left: at the Jets, then the Broncos and Dolphins at home." }
+      "playoffs": { "label": "Make playoffs", "probability": 83, "explanation": "The Athletic's playoff simulator, Dec 27: 83%, up from 80% despite the 34–0 loss at the Jets, because Pittsburgh and Cleveland also lost. The simulator gives 99%+ with two wins in the last two games (Broncos, Dolphins), 89% with one and 23% with none." }
     }
   ],
   "sources": [
@@ -193,6 +193,21 @@
     { "title": "RocketNews — The Prem: Sale 26–29 Gloucester (Dec 26)", "url": "https://rocketnews.com/2026/12/the-prem-sale-26-29-gloucester-cherry-and-whites-go-third-in-table/" },
     { "title": "Yahoo Sports — Dragons end 22-game losing streak against Cardiff (Dec 26)", "url": "https://sports.yahoo.com/general/articles/dragons-end-22-game-losing-171714741.html" },
     { "title": "RocketNews — Ospreys 45–20 Scarlets (Dec 26)", "url": "https://rocketnews.com/2026/12/ospreys-45-20-scarlets-sam-parry-hat-trick-inspires-home-urc-win/" },
-    { "title": "Pro Football Network — Patriots Playoff Meter", "url": "https://www.profootballnetwork.com/nfl-hq/teams/new-england-patriots/playoff-meter" }
+    { "title": "Pro Football Network — Patriots Playoff Meter", "url": "https://www.profootballnetwork.com/nfl-hq/teams/new-england-patriots/playoff-meter" },
+    { "title": "Irish Times — Munster 24–7 Leinster (Dec 27)", "url": "https://www.irishtimes.com/sport/rugby/2026/12/27/live-munster-v-leinster-updates-rivals-clash-in-festive-interpro-at-thomond-park/" },
+    { "title": "Irish Examiner — Munster overpower Leinster in URC derby", "url": "https://www.irishexaminer.com/sport/rugby/arid-41954740.html" },
+    { "title": "Ruggas — URC round 8 results", "url": "https://ruggas.co.za/munster-stun-leinster-glasgow-top-log-as-sa-teams-gear-up-for-urc-return/" },
+    { "title": "ESPN Brasil — URC table 2026–27", "url": "https://www.espn.com.br/rugby/classificacao/_/liga/270557/ordenar/gamesbye" },
+    { "title": "Munster Rugby — senior men fixtures", "url": "https://www.munsterrugby.ie/fixture/list/14" },
+    { "title": "Dave.sport — Bath 12–27 Leicester Tigers (Dec 27)", "url": "https://dave.sport/news/bath-12-27-leicester-tigers-match-report/" },
+    { "title": "Yahoo Sports — Exeter 20–19 Saracens (Dec 27)", "url": "https://sports.yahoo.com/general/articles/exeter-seal-dramtic-win-over-171349728.html" },
+    { "title": "All Things Rugby — PREM round 8 fixtures", "url": "https://allthingsrugby.com/news/gallagher-prem-round-8-preview-leicesters-rec-test-and-a-festive-fight-behind-the-leaders" },
+    { "title": "Yahoo Sports — Buccaneers 26–9 Falcons (Dec 27)", "url": "https://sports.yahoo.com/nfl/articles/good-bad-ugly-buccaneers-26-221301455.html" },
+    { "title": "Buccaneers.com — Week 17 vs Rams set for 1 PM", "url": "https://www.buccaneers.com/news/bucs-week-17-game-vs-rams-set-for-1-pm" },
+    { "title": "Saints 41–16 Cardinals (Dec 27)", "url": "https://www.fox8live.com/2026/12/27/saints-win-back-to-back-games-first-time-this-season-routing-cardinals-41-16/" },
+    { "title": "Boston Globe — Jets 34, Patriots 0 (Dec 27)", "url": "https://www.bostonglobe.com/2026/12/27/sports/patriots-jets-live-score-news/" },
+    { "title": "Yahoo Sports — Patriots playoff odds rise despite shutout (The Athletic simulator)", "url": "https://sports.yahoo.com/betting/articles/patriots-playoff-odds-rise-despite-223847784.html" },
+    { "title": "NFL standings after Week 16 Sunday", "url": "https://1001rss.com/article/4829108-nfl-playoff-bracket-picture-2026-27-and-afc-nfc-standings-after-week-16-sunday-slate" },
+    { "title": "Pro Football Network — Patriots playoff scenarios after Week 16", "url": "https://www.profootballnetwork.com/patriots-playoff-scenarios-week-16-2026/" }
   ]
 }

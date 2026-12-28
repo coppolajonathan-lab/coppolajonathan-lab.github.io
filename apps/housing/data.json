@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-21T00:13:08-05:00",
+  "updated": "2026-12-28T00:09:42-05:00",
   "area": "Brandon, FL (Hillsborough County)",
   "property": "3 bed / 2 bath",
   "rent": {
-    "headline": 2135,
+    "headline": 2129,
     "method": "Mean of the most recent 3-bedroom averages from five rental-listing trackers.",
     "observations": [
-      { "source": "RentHop", "value": 2200, "as_of": "Dec 2026", "url": "https://www.renthop.com/average-rent-in/brandon-fl" },
-      { "source": "Zumper", "value": 2180, "as_of": "Dec 2026", "url": "https://www.zumper.com/rent-research/brandon-fl" },
+      { "source": "RentHop", "value": 2163, "as_of": "Dec 2026", "url": "https://www.renthop.com/average-rent-in/brandon-fl" },
+      { "source": "Zumper", "value": 2186, "as_of": "Dec 2026", "url": "https://www.zumper.com/rent-research/brandon-fl" },
       { "source": "Trulia", "value": 2200, "as_of": "May 2026 (not refreshed)", "url": "https://www.trulia.com/average-rent-market-trends/brandon-fl/" },
       { "source": "RentCafe", "value": 2115, "as_of": "Dec 2026", "url": "https://www.rentcafe.com/average-rent-market-trends/us/fl/brandon/" },
       { "source": "Apartments.com (apartments only)", "value": 1982, "as_of": "Oct 2026", "url": "https://www.apartments.com/local-guide/brandon-fl/" }
     ],
-    "trend_note": "3-bed rents are edging up year over year (RentHop +1.7%, Zumper +4%); apartment-only rents are down about 1.5% (Apartments.com)."
+    "trend_note": "3-bed rents are flat to slightly up year over year (RentHop 0.0%, Zumper +4%); apartment-only rents are down about 1.5% (Apartments.com)."
   },
   "price": {
     "headline": 367500,
@@ -22,7 +22,7 @@
       { "source": "TopHap — ZIP 33511", "value": 367000, "as_of": "Aug 2026 (not refreshed)", "url": "https://os.tophap.com/api/reports/geo/zip/33511" },
       { "source": "Horizon Palm Realty", "value": 370000, "as_of": "Dec 2026", "url": "https://horizonpalmrealty.com/market/brandon-fl" }
     ],
-    "trend_note": "Prices are flat to slightly down (Momentum −2.0% YoY; ZIP 33511 −3.9%). Homes go under contract in about 39 days, with about 4.0 months of supply."
+    "trend_note": "Prices are flat to slightly down (Momentum −2.0% YoY; ZIP 33511 −3.9%). Homes go under contract in about 39 days, with about 3.9 months of supply."
   },
   "assumptions": {
     "rate_pct": 4.5,
@@ -43,6 +43,7 @@
   "history": [
     { "week": "2026-11-16", "rent": 2135, "price": 374000 },
     { "week": "2026-12-14", "rent": 2135, "price": 367500 },
-    { "week": "2026-12-21", "rent": 2135, "price": 367500 }
+    { "week": "2026-12-21", "rent": 2135, "price": 367500 },
+    { "week": "2026-12-28", "rent": 2129, "price": 367500 }
   ]
 }

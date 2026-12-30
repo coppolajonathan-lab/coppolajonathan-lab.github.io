@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T00:16:00-05:00",
+  "updated": "2026-12-30T00:20:00-05:00",
   "teams": [
     {
       "id": "usf",
@@ -159,7 +159,7 @@
         ],
         "highlight": "New England Patriots"
       },
-      "playoffs": { "label": "Make playoffs", "probability": 83, "explanation": "The Athletic's playoff simulator, Dec 27: 83%, up from 80% despite the 34–0 loss at the Jets, because Pittsburgh and Cleveland also lost. The simulator gives 99%+ with two wins in the last two games (Broncos, Dolphins), 89% with one and 23% with none." }
+      "playoffs": { "label": "Make playoffs", "probability": 80, "explanation": "NFL.com Next Gen Stats model, Dec 29: 80% entering Week 17, rising to 96% with a win over Denver on Sunday night or falling to 69% with a loss. (The Athletic's simulator had them at 83% on Dec 27.)" }
     }
   ],
   "sources": [
@@ -210,6 +210,7 @@
     { "title": "NFL standings after Week 16 Sunday", "url": "https://1001rss.com/article/4829108-nfl-playoff-bracket-picture-2026-27-and-afc-nfc-standings-after-week-16-sunday-slate" },
     { "title": "Pro Football Network — Patriots playoff scenarios after Week 16", "url": "https://www.profootballnetwork.com/patriots-playoff-scenarios-week-16-2026/" },
     { "title": "Yahoo Sports — Harlequins 35–40 Northampton (Dec 28)", "url": "https://sports.yahoo.com/college-sports/articles/mcparland-hat-trick-helps-northampton-193839752.html" },
-    { "title": "Bleacher Report — Week 16 NFL scores and playoff picture", "url": "https://bleacherreport.com/articles/25549573-week-16-nfl-scores-afc-nfc-playoff-bracket-picture-standings-and-results" }
+    { "title": "Bleacher Report — Week 16 NFL scores and playoff picture", "url": "https://bleacherreport.com/articles/25549573-week-16-nfl-scores-afc-nfc-playoff-bracket-picture-standings-and-results" },
+    { "title": "NFL.com — Postseason probabilities: how Week 17 can impact the playoff pictures (Dec 29)", "url": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-17-can-impact-afc-nfc-playoff-pictures" }
   ]
 }

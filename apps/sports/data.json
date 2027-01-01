@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:09:58-05:00",
+  "updated": "2027-01-01T00:12:00-05:00",
   "teams": [
     {
       "id": "usf",
@@ -81,7 +81,7 @@
         { "date": "2026-12-05", "opponent": "@ Harlequins", "result": "W", "score": "32–28" },
         { "date": "2026-10-30", "opponent": "@ Bristol Bears", "result": "W", "score": "22–16" }
       ],
-      "next_game": { "date": "2027-01-02", "opponent": "@ Exeter Chiefs", "time": "Kick-off TBC" },
+      "next_game": { "date": "2027-01-02", "opponent": "Exeter Chiefs", "time": "12:30 PM ET" },
       "standings": {
         "title": "PREM table (top 4 reach the semi-finals)",
         "summary": "1st after round 8, two points clear of Bristol, following a bonus-point 27–12 win at Bath. The round finished on Monday with Northampton winning 40–35 at Harlequins (six tries to five), which lifts Saints to 5th, seven points behind Leicester and one behind 4th-placed Gloucester.",
@@ -101,7 +101,7 @@
         ],
         "highlight": "Leicester Tigers"
       },
-      "playoffs": { "label": "PREM semi-finals (top 4)", "probability": 80, "explanation": "Claude's estimate. Leicester top the table after a bonus-point win at Bath and sit seven points clear of 5th-placed Northampton, with ten rounds left. Next is a trip to Exeter on Saturday." }
+      "playoffs": { "label": "PREM semi-finals (top 4)", "probability": 80, "explanation": "Claude's estimate. Leicester top the table after a bonus-point win at Bath and sit seven points clear of 5th-placed Northampton, with ten rounds left. Next is Exeter at Welford Road on Saturday." }
     },
     {
       "id": "bucs",
@@ -211,6 +211,8 @@
     { "title": "Pro Football Network — Patriots playoff scenarios after Week 16", "url": "https://www.profootballnetwork.com/patriots-playoff-scenarios-week-16-2026/" },
     { "title": "Yahoo Sports — Harlequins 35–40 Northampton (Dec 28)", "url": "https://sports.yahoo.com/college-sports/articles/mcparland-hat-trick-helps-northampton-193839752.html" },
     { "title": "Bleacher Report — Week 16 NFL scores and playoff picture", "url": "https://bleacherreport.com/articles/25549573-week-16-nfl-scores-afc-nfc-playoff-bracket-picture-standings-and-results" },
-    { "title": "NFL.com — Postseason probabilities: how Week 17 can impact the playoff pictures (Dec 29)", "url": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-17-can-impact-afc-nfc-playoff-pictures" }
+    { "title": "NFL.com — Postseason probabilities: how Week 17 can impact the playoff pictures (Dec 29)", "url": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-17-can-impact-afc-nfc-playoff-pictures" },
+    { "title": "RugbyPass — Leicester v Exeter Chiefs (Jan 2)", "url": "https://www.rugbypass.com/live/exeter-chiefs-vs-leicester/" },
+    { "title": "We Talk Rugby — Exeter Chiefs fixtures 2026–27", "url": "https://wetalkrugby.com/team/exeter-chiefs/fixtures/" }
   ]
 }
